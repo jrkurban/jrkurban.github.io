@@ -1,5 +1,745 @@
 [
   {
+    "id": "cc0720ea133be6da",
+    "title": "Erhebliche Auswirkungen: Kabelklau? Züge und Internet im Ruhrgebiet ausgefallen - STERN.de",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbzNQdGcxNGx3YjMtN21wSDI5UVNsUnpGWERDQlBsaDBnc0duLUlrZVpJQVBOMDlRd2MtRGhTZHZZU2h3dUNWVUNWQnQwcFVEV3h2OVM4eFZycEo2a01HeGpiTVFZandMWWI5MVk2b29RNmpua2dLNVFjY2V1VnAtTUFrSW1UZmtRVjNmWXBWZ05Nck1zQzcySm00UGN3YUlJUF9xcFJhSmlkbENib3RjTmVEZTlKajB0dVVvZm54SzFFWGhWYTJqc2tnaXlVS3ZYQWE3QjdmTXZ0ZWxaRDVUbHFYaGJPYm1aNV96LXF3?oc=5",
+    "summary": "Erhebliche Auswirkungen: Kabelklau? Züge und Internet im Ruhrgebiet ausgefallen&nbsp;&nbsp;STERN.de",
+    "published": "2026-12-01T21:36:55+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "d7ff3bef1a7418a5",
+    "title": "VfL Bochum: Irre Riemann-Party und mehr – was man zum Augsburg-Kracher wissen muss - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRExoQ3R3R0FqN2FoT2VyNXR3cjNZbmt0RGhkb0p1NWlvelVZN0FvTWpraER0ODl6Y2NNMFQxdE8zUl94UDRhdXU1Y19zTURXeUtvOFoxOUdoSGc0aTFpc193R0hNLWN4eUtJakpPOWM1VkFyQnNkNXZQMlBuWDJQbjh6WUo1RUNKdktuVXlZV0NZRXFsSGRuOWhZd1BLWW9fczRaSzlpNVVKNlgyLXR0UnBLY0xrNjdKaDJtYXhQNDRYcnM4cXc3bElTYU4wNVlNOEJn?oc=5",
+    "summary": "VfL Bochum: Irre Riemann-Party und mehr – was man zum Augsburg-Kracher wissen muss&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T21:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "8c61fee4f9971522",
+    "title": "Bochum: Am Küchentisch ermordete er die Schwiegermutter - BILD",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2FjVzFUREp6MmtUZlFpaU81YTVCZHdJZGxvTkl2ZnIwNDVmUmdTWThmWGR2ZmptVDhEOFVvVnhPbzZuOU1DcXhYN2Zkb1lWZ3A3SVlLc1pXVnd2aVBzYUFxeGFiby16SUVudHNQUUZzRUZfRElST2pRYjRGV21yWTYwWjR3YWJCNmNNZFRtSVI0VHB0b0dYMDlZYXdSejVMUm5qajl4eEVEaXdzXzRXUDh6T0Y5UnpyRzJNam81UDZzcmlMYTBCWQ?oc=5",
+    "summary": "Bochum: Am Küchentisch ermordete er die Schwiegermutter&nbsp;&nbsp;BILD",
+    "published": "2026-12-01T20:37:53+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "03a85ad96a40571b",
+    "title": "Vodafone gibt Entwarnung nach massiver Störung: „Kabelschaden behoben“ - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSmNrTnpnZkVPaXJ0Qmxsem1IYXp0WmxnTWNDVWpIeWV2NXIzanFRMncyV3ZFNFMyTXZWWXBSVEYwVEZyc2hvNkh1ajR2RWpHMGRpYjB2QU5MT3RjYnFlN3VOVUhyZ29LOHJ2OWdlcU9Iak42bElmRU9SeHU4cERsd0x4dDI4Vy16UHZjY2lRb1RoV09LTmYyQWdLV1hLSWZ3RnlmZ1VZZUNxYmdZcnhpSFRXWTJBQmF4UnNDTUgteTladWlZdndHNkxFNHZSd01WV19Peldwcw?oc=5",
+    "summary": "Vodafone gibt Entwarnung nach massiver Störung: „Kabelschaden behoben“&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T20:16:59+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "58692613d1a044ce",
+    "title": "Hallenstadtmeisterschaft Bochum 2027 ausgelost: Zwei Hammergruppen - alle Infos - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdjRqc19JNlhfWUtZbG5LY1VIRFI4eEFfQklJWEdUUHp4aDE5Wlh2V3RiNVdHS0c0bHhQWnV0NnFQOW4xNmRzVDNnV1U0NE45NnhuZkllTUVMcVRjaVBhaTc1Y1VRV09CbFgycGIyd0s3ZVZzM0EtdlZWQkRtM0hVcHRhZHNqTmJHUVBPZ01uaGRsMmNCcHB5QVpMN25Ha3RfeDJoUFQ0X3d1djdiT1d1a3ROa3hsS19WbUxTTTVzOTB3VzdwSFFOU3l2bkg1YVhuNzhkWWR4RW5UQQ?oc=5",
+    "summary": "Hallenstadtmeisterschaft Bochum 2027 ausgelost: Zwei Hammergruppen - alle Infos&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T19:24:03+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "582a5c2d27bd88d4",
+    "title": "VfL Bochum vor Pokalspiel: Rösler spricht über Holtmann, Hofmann und seinen Vertrag - WAZ | Westdeutsche Allgemeine Zeitung",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbUFGQ0lITHh0YWg4aF9hR2thR3hUV1Z1UFQwdVhkSmxRNGpIN01qUllsXzZJellwTDJOT0NsOGoxUk52SHRQakxaMjgxbFozZlZFS3hwemdpVXJkQTVtWERpaGZiX3hnYkdBbzBLU3FYZTRuUlZiNk5KT1Vvb0ZqV0lUbmoxZnp0YU5zTjB4QlBWdGp2cV9nQjZycGp3aExzZEduTUdyeUE1X3FNd0NMdFNCMjJReVhjNDJxcXJ3MHVIaXRaRmtWTl9xMkVpNThCSUZMR0hpWWs?oc=5",
+    "summary": "VfL Bochum vor Pokalspiel: Rösler spricht über Holtmann, Hofmann und seinen Vertrag&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
+    "published": "2026-12-01T18:38:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4c6d58418d9eecbe",
+    "title": "VfL Bochum – FC Augsburg: Läuft das DFB-Pokalspiel im Free-TV? - Augsburger Allgemeine",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSTFwLWh6aEFkVlRMN0Y3ZGNHTXN6TDZJRS0tYzRhQXg2NHdkQzYwT1hpbFVxTjVXZUpBZmlNbnk3ci1tY0QtbV85MFl4andzenpLUkhTdXBYQk1ZVDFVRWdXNGYxeEo3WUNDd2gwNXI1MWx2SW5FczNkaTVJYWlkYjIwVXZPWk9CcW16WTRCUXkzTlNHUF91SVd2aGhDMDFMaVppWlFLYm9aZ1hHZ0hSdlBfR2NpUV9yTGs4b1drX1lIVjhwand5eWZpb0x2dmc5UXNxQlh3YUxtZGw2TDdNQlgyc3NNUVV1QURHTUpVRl9LVGM5TWlmTg?oc=5",
+    "summary": "VfL Bochum – FC Augsburg: Läuft das DFB-Pokalspiel im Free-TV?&nbsp;&nbsp;Augsburger Allgemeine",
+    "published": "2026-12-01T18:34:42+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "f0f319190df59c01",
+    "title": "Haltestelle Ruhr-Universität Bochum bekommt neues Dach: Das sind die Auswirkungen - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTDFKSzlnR29KbEk4WTVObkdBYmVaRXJFTS1sV2t6aXNCcWl0cC1hWWdOTHhnMTVnREJDQUFzZlR0VEk3R3FJdTRoTHZ6cjYwVnd2enU4MWJQT0JXeFY5ZmlPaXk2SU1YREpvQVFmZFhEcFRkVllFbHh0bXJlMHJ1bWp0LTJlb0F0a2t0UDdIbUhJY3pkTThMQXVMZlEtQTJ3cHlJRFFzelpPUkNJSkZ4bnl4XzNkWkd2Q04yLWd6ZFBSNXVPNFBEZ2hIUm9MV0lmMldv?oc=5",
+    "summary": "Haltestelle Ruhr-Universität Bochum bekommt neues Dach: Das sind die Auswirkungen&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T18:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "9111231d3140ff1c",
+    "title": "VfL Bochum vs. FC Augsburg heute live: DFB-Pokal im TV und Livestream sehen - SPOX.com",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbDFaWW5EZ1BrUUNOUTJ3ZTdaTmtPN0JnMFJ4Z3NxSXQ3Z0ZUajJsMVRKeU1md1FHUFN1emxxNlNSOGtlbk9HWmNLRC1Nc2huY29BaHY5SEh1bVU5OFBMeWE5ZkhNaUVjYVVscUtZaWJFMUwwU0YybHpJWkNFanpWT1dLUTB4bmdlaEJKaTIydjU1ZDdVMWNhUFg0NXctS3N3YjFwTXprMGp4b0tlTGQ2bzJMTHJNVURYR1cyWlhrNWtKRkthOEs4cE5vSVV6REpUT19oaWFibURyTVRlZVVSODQzOA?oc=5",
+    "summary": "VfL Bochum vs. FC Augsburg heute live: DFB-Pokal im TV und Livestream sehen&nbsp;&nbsp;SPOX.com",
+    "published": "2026-12-01T17:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "574fa8afe511c5f0",
+    "title": "„Verhalten von pubertierenden Jungs“: Justizbeamter nach Schlägerei vor Gericht - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSXNNOTFzTlcyem80NjVUZ2ZWRk5GZnNSNHJoNVU3bmlUTUgwTk5XVzU4d0RQZXAwQkNZUGw5WGRYSnh5X191RWxqYTRNdFoySGk0YkpCcWpFU2p5VXJrNW5RQ1dMSDFqcS04SWJpTl9UaVh4V1k0MGJXNG1fOWtvVHV0S1hTbzFjS1E3Y1VObUJtNm1WMExRMVhVWF84Rl8yRXdPV296QS1nWlNjLTkzUjBzS1pLazRIUmQtZFFCcFk2dVkwYV9aT0o0YlQ3dw?oc=5",
+    "summary": "„Verhalten von pubertierenden Jungs“: Justizbeamter nach Schlägerei vor Gericht&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T17:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "c431dbbec301a492",
+    "title": "FCA-Trainer Manuel Baum will auch im Pokal „überwintern“ - Augsburger Allgemeine",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0FLTloxT0JGUHk0dlpiak5aNGU2Tm5CNXNJRjB6eFFudzEtcmN0Y2dkTkFMSkFCZFBMX213akFKQXZ6S3hVTDgtNXBjMUNEMkF6dTQzS0w5bUQzal8xRHNaV2VuanhkQ2VqUkNlRWE3b2lpbl95RU1FaG5GTnZicXdVSkhQMEZNS2RFMEZ3Zld0SFZOSlhERGhZRkJpR2E4Mi1XNVp5V2V1eEVVTGxLeXZaejVEaFN3anlyOF9xUVNkR19wbjlpUlAzMUxDT3hodFZGSUJpdkI?oc=5",
+    "summary": "FCA-Trainer Manuel Baum will auch im Pokal „überwintern“&nbsp;&nbsp;Augsburger Allgemeine",
+    "published": "2026-12-01T16:54:15+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "88375fb7638e0c2c",
+    "title": "Warum der VfL Bochum auch gegen Augsburg mit breiter Brust antreten kann - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFU5bHplRUl4b2V5cnFEQkdCWDlJel9BV01VNnRnU3RKR1FRamVnLVVEVGw0b3loQnE5aDMxY1htYXZzZ1hmdjg0SkZxM1R1Uy1HMUxKd1F4RTBPZS02Y0lqclZhQmJFZlhOYWQ4RkFtMzh4OURaWVBsb005NzM3REROby1iMFF1V2FrdWFnOHBUU0tGbGRrbHp2dW9RWmdwMndnV3ZEZEc2VE9tcGRpenl6UjNJdlBjQ0NlcWtpY01KdEsyNi1vSTJR?oc=5",
+    "summary": "Warum der VfL Bochum auch gegen Augsburg mit breiter Brust antreten kann&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T16:48:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "7e13b4337b603c17",
+    "title": "Bochum vs. Augsburg Tipp, Prognose & Quoten 02.12.2026 - DFB Pokal - Wettbasis",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVW5qbDZDQk9hZzlRTmpkdTN6NUVPckgwcGxrU2lVS212UTVrN0M4cnhKX3lGQklFNkJWYzBqRHlRRS1xdnRFaDcyLTdQWlUzZW4tMEhlYXNOdUZraUdZdjUxeDl3RWxNV3NHejdkTXI0SUhoWmxMOHpXcWU1cmNTMVhpMVBQTmc0SW5rSzZ6bnRYMXR1SnVXX3dFSEdRaGtQbDl0cDlXdw?oc=5",
+    "summary": "Bochum vs. Augsburg Tipp, Prognose & Quoten 02.12.2026 - DFB Pokal&nbsp;&nbsp;Wettbasis",
+    "published": "2026-12-01T16:40:47+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "777a8963212ff284",
+    "title": "Landgericht Bochum - Schwiegermutter erstochen: Gericht verhängt lebenslange Haft - Panorama - SZ.de - SZ.de",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdXR4T2lVZ3N1b3dfZnh3UXZLN2dZSmlGRmRxZjJlalFJOW5idmt4OWRPbzJmbG9mOVNYaENGYl9SeGxUTzItdndSRmNkQU91d1JkMHI5RFB0NUVsQVhWX2V4emZINXAxLWZLMGJVU1hIdTItdUg1MFUwS2NjcW94eVN3SXRDNzZRNzdobkhZOGZ0aDRQd21GQnVLc2VaZTR2dEx2S0tyTFJ4Wjd4YWV5Z292Sk10dDU1RE5hbkZCWE5QS3lUNW5PMXJvVEpKcDVoWkVXZkNtV3NGQloxU3BJYUNQdnFBYXh4bUxzT2VxTC0za3Q3R3gtcQ?oc=5",
+    "summary": "Landgericht Bochum - Schwiegermutter erstochen: Gericht verhängt lebenslange Haft - Panorama - SZ.de&nbsp;&nbsp;SZ.de",
+    "published": "2026-12-01T16:10:14+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "d6103ef98c12cb1f",
+    "title": "Landgericht Bochum: Schwiegermutter erstochen: Gericht verhängt lebenslange Haft - STERN.de",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTk5CVWd2MUcwV3RTcmRpcmFveGU5ZTc3V0R6MTU4d3JpeU02TDJacVduaHZDbjdLMENNRF91Y0plZmNlcU1EUnpRVDBKakg2SzIyUWUwMjB4UHZhc3pJUUExU0w5aU94U0lWZjJJcXRYcjFmcDhNclFERGF0UDVsdnRQOG84c29ibDROMVB6eTctX3RUbWZPOGVOaXg1UFZ2MmRNS3NrWVY2cXRjNXVfZ3puc010eVcyZF9ZWm1LMUQxWVFsak9zbmNBc0lMekRjNXI2OUdaZEZNVnZSeFFKeXNZM1RpX2xJV09QQ2ZfUQ?oc=5",
+    "summary": "Landgericht Bochum: Schwiegermutter erstochen: Gericht verhängt lebenslange Haft&nbsp;&nbsp;STERN.de",
+    "published": "2026-12-01T16:10:14+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "6c6fce5a258a82c1",
+    "title": "Prozess in Bochum: Schwiegermutter erstochen – Gericht verhängt lebenslange Haft - RP Online",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOHg5Y1JRVjdjQU1OSS1RdmxNam5RNGdPQnIxcWlyZ2k3RVY2ZUxfa1o1bG0tdU5YOGpIU2hhMFNvOW1SYk8xLUQ4dEF5U3ZLUk4xOWt6ZlhOa255eW9XSzBRME1zdVRtYUVBTnBUeHJsSDdPekt4dEN0LVZ1dmpHVUdnZm1tdmpVaEhTMXpPc1NKTl85SVp4U0l3VDIydnRxV0djakQ1aFdNMlhUMVJ0X0tBQUlPQQ?oc=5",
+    "summary": "Prozess in Bochum: Schwiegermutter erstochen – Gericht verhängt lebenslange Haft&nbsp;&nbsp;RP Online",
+    "published": "2026-12-01T16:10:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4281ce471f5c7f19",
+    "title": "Störung bei Vodafone in Bochum: Können die Kunden auf Entschädigung hoffen? - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWEtsY1BtUTJuQkUwSFBxNndFTUt4OF9VQ05pXzBBMm5LMjYtVm4xTWZqX2dsU0hEWlNZaHN2RUNUdF83aE0wMWlERVRJMzlmTXRvR1l6eS1ySGVTLVRfR0NzUnpQRUNiV3VxUUVlUmJZZHQwRXB5SHRPOE1kWjVIUzN0UTREMlBZX1NJYkJFOWl4YVppV2o0VThXLVFvbG13emZvb3hfSXgzWlFZeG9vdlE2ODJDbEV6UVA1UXJmaVRnU1NlNTBHcXIwOC0?oc=5",
+    "summary": "Störung bei Vodafone in Bochum: Können die Kunden auf Entschädigung hoffen?&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T15:56:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "95a26dbbbbc951a4",
+    "title": "Stadt ließ Hund Whisky einschläfern – Gelsenkirchener Richter übt scharfe Kritik - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeFNMYWtLZzJxajJDbGVoOTA1bUVONTlzd0F4VmVSa216cDlpWEpJTTlramY5QllHUm9kMnVkR2hoR3RxNG9vb0doZkdLTUw5Q1NqazU3WEhXclVwV2JSdE0tY2MyRkhpSjd1eVZaS25hTVVLSGtUS3R0VWpGQTJYb05wU25jTm9aOW1RNk9OUlY5SWNadUF4a3NsNUNjeFl5dDZkUFBHWW9JUnlsTGE5QVZyR1ZPemhpdmhtNW96b2htaGgxQVk4SnFWN2dtTXFHTUFlSnpRZVh1LUQ5?oc=5",
+    "summary": "Stadt ließ Hund Whisky einschläfern – Gelsenkirchener Richter übt scharfe Kritik&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T15:54:20+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "8723c0ed86796c37",
+    "title": "Bochum haut den FC Augsburg raus - OneFootball",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NdmFjZEpqSXRrWUpGYWYtaG51UG1laGc2RkdtRzhmYWhTNU5qaE1zdkxldHB5eVpBZWlrSzVYc0k0QTZBaGdMWHhFVlFKdW9uYlRjLS1QcTVMc1k3dDR5UEdVUjZFVnNidzU4OFo3LTZpTXRBVXQ0a0dacDdIZGM?oc=5",
+    "summary": "Bochum haut den FC Augsburg raus&nbsp;&nbsp;OneFootball",
+    "published": "2026-12-01T15:23:01+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "18f9f7fece5218f0",
+    "title": "DFB-Pokal: Augsburg will in Bochum Revanche nehmen – \"Keine Taktierereien\" - RevierSport online",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNi14V3pTY3RMNTBTUmZJU0p6R2ZRdmhnX0gyNVZPM1hkbGlQSGxFU184VUxsdFRpTFFpM3duMy1ZZ2lCVWhpQUZWaVZKWkRJakNMTmpaRmlwNThwdm5GaDRDS1VOem92ZGt6bWVfUmJVcGVPMUNYaU9WaGs2bms4a3RFaUV6eERmR1FGSGI0S1FaeHlGZkU4REZzSGJCN0hiUGk0Si05SGhZcVdkVG1CUWtMbHN1SUNSQ21QUm0zN24?oc=5",
+    "summary": "DFB-Pokal: Augsburg will in Bochum Revanche nehmen – \"Keine Taktierereien\"&nbsp;&nbsp;RevierSport online",
+    "published": "2026-12-01T15:17:49+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "814b17a801495549",
+    "title": "VfL Bochum spielt mit Karademir gegen Augsburg – Riesenchance oder Risiko? - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM0F5TF9XRVNLc25JVTRiSFJpODFwc2Y4cEVoX0F1dkItczFZYTdfLTgtOC1fb1FLTS1OZDRxQVI0ZFc3QjdGWHIyTTBUNU9LWFBlLTU5R1IwR0Z4OC1EckRHZ1pGZzY0R2RDNVhwendkalNuZThPbnJHSVk0dDd3b2hsOTF4NlBHUmxPOGRWckZGVnBDYi1TR09oWm1yUTlsWUxnWllVRnlNTHlxcnptTWJBc2VOVkt0OERkVjEzVG9rZDFIdlRYcg?oc=5",
+    "summary": "VfL Bochum spielt mit Karademir gegen Augsburg – Riesenchance oder Risiko?&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T14:54:22+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "c2b1a48feb1da0e2",
+    "title": "Augsburg heiß auf Pokalfight in Bochum: „Jeder Bock drauf“ - Pnp.de",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdF9aNHc4eDFlTWZDdGNFUW5vQms4ZW1xSjA0ZldHdF91emcyQ1Fkd0Rhd0xlR196cFJfMmY4MVllaXNUM2JJX0xkWTV4dlVUNFZXWXJXTE04anFSTThMeGkzclV2SmlVYk9yOXE4NDQtU29CaGRQUVRNMEVlSEpydkV5WE9IUFg5d2p0TG9ZVWp1MjNTTnlrd3RHeFJ5RjVEZnV2Y3Bn?oc=5",
+    "summary": "Augsburg heiß auf Pokalfight in Bochum: „Jeder Bock drauf“&nbsp;&nbsp;Pnp.de",
+    "published": "2026-12-01T14:49:18+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "53c5613c315b4861",
+    "title": "Bayern: Augsburg heiß auf Pokalfight in Bochum: \"Jeder Bock drauf\" - n-tv.de",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTHJHaWhDb1VIYnBoRXA5S3ZBc3RSWi03NUZCeG5XY1JPTTNFSy00YkNnOXdZZXRjVFRqOVpneFBFaWNDd0huNE92bW0zN1dMd3VicXpPS3ZsRE5QRldUZ2xGdkN6dVdxSkh2RmIteW5NRTlScFEyUXd6V3UwR1g5bEJDVWxYdEh1dFNKb1ZsT05NUzRNTFJoQjZTU25rNXN3QXYwV1dNUFVJVjdjMWY0?oc=5",
+    "summary": "Bayern: Augsburg heiß auf Pokalfight in Bochum: \"Jeder Bock drauf\"&nbsp;&nbsp;n-tv.de",
+    "published": "2026-12-01T14:43:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "a488caa01509a4e6",
+    "title": "Revanche für 2025? - Augsburg heiß auf Pokalfight in Bochum: „Jeder Bock drauf“ - Bayern - SZ.de - SZ.de",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSkZEY3JNMnJ3WEpYZzREMk1MemU1d3dLY1FrNF8xYzg2T296bDBoNlozNXBldVpwUnlib3hxWm51Xy0yNEREREE2cjllc1ducG1veG1IWnhHVHA1OFR0aHVvcmZtRndiRkFVVWVLbWNqNDhrNkpsYlRONWY2UzA1dmFsdldWTTNDV0tYcUZsMHJKcHlSOUpWLUp4ck9fMmhhUm5NZUwtRHg1U2NRUER4cDR3RGpSYVVFNzRGa0o1am8xR2JxSUx2MG5Od0NZZFdrUm9KUW4wNFM4WHg5T2JIRUt3dHJ2Q1k1N2t4X3ZpU2c?oc=5",
+    "summary": "Revanche für 2025? - Augsburg heiß auf Pokalfight in Bochum: „Jeder Bock drauf“ - Bayern - SZ.de&nbsp;&nbsp;SZ.de",
+    "published": "2026-12-01T14:42:47+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "1167e0218faca2cc",
+    "title": "Revanche für 2025?: Augsburg heiß auf Pokalfight in Bochum: «Jeder Bock drauf» - DIE ZEIT",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenRkUWRaazE1aDRxdlEwV05NRzg5ZmxKd3VJSlViUUpaVHQtQzJMMUVVRmJveWNvZGk5M192LWhsUU9hVWlYX1FrLVFDNFFMX0ZXTkhtY3RkVTRBaS1fWFFFb1FKSTU1OGxNTXBZb0o4RmxpYThWV1ZzRmhJUXRJRmg2ZHRNZ21PbUs0V2F2Z0xxYlU?oc=5",
+    "summary": "Revanche für 2025?: Augsburg heiß auf Pokalfight in Bochum: «Jeder Bock drauf»&nbsp;&nbsp;DIE ZEIT",
+    "published": "2026-12-01T14:42:47+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "239828acab9d68ea",
+    "title": "Hüpfverbot im Ruhrstadion Bochum: Wie groß das Risiko wirklich ist - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmVyUGxuVnVEQ2s1S1FibWtpZDQtRXhOV2VrQWFBbkxVcWM3TlhqcnBBZFdMcU1mX1gwWXh6dTAzWVA0WEtXODJpN3lobnBlNzZoRm9HZllEODBWYkxGRmlzWjgyM2lUV0NuSDdjSV9YVG9aM2JiN2dxV0hFTHJNci1ENHJJeno5b2tZYWN6N3VLbldHMFpCNUdMQlRqOVlIdTZOdzFiTDFhUzVxbU56ajN4dERTclI0YUJIb1BUeGU?oc=5",
+    "summary": "Hüpfverbot im Ruhrstadion Bochum: Wie groß das Risiko wirklich ist&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T14:34:10+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4c8f5f38d6cba22b",
+    "title": "„Sei ein Mann!“ Rivale fordert Bochumer Boxer Kevin Saszik nach Ruhrpott-Derby heraus - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenFzTVhHZWZuNXZ6LVc4aVh6Y2lzSG0xS3NoUWl6T0RzOFdPZnl3UWdYR1NzQWlpdmVFS3lHYXpvTVpGaVY0cTY2WG0tUUdhajZ3WlJ5Z0RHZWlwZ1JwNHU0T2hJMVoteFpTdFFDR0NIdmlTYlB3TkUzMzVValBPZkZOU0NpTUNtdWxWWThjdGlpa2UwaHktLTNsU09UQ201Vi1GcUtXSGdLMjFEa3AzUjdLbEw0cUpYYXZUWkh1NFFqY0wya0xRZTBLNG11OUtpMDlkN214Qk1QdmU3TDBWYw?oc=5",
+    "summary": "„Sei ein Mann!“ Rivale fordert Bochumer Boxer Kevin Saszik nach Ruhrpott-Derby heraus&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T14:30:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "22257fd5e86a2e3b",
+    "title": "„Wir wollen mit allem, was wir haben, überwintern“: Baum ist heiß auf Pokalfight - Augsburger Allgemeine",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQalU2YVpBWmUzRUJSbVRDc04yV3N1ZnVfT2pBZmNrc1ZPdGptRlhnQ1N2ekhvSlZuMGNBSVYteGZSRDFydFJRMHR1NXZkckdhUnJUZnY3OGtrYkpjXzRmOW4yc2dvd2xHMXZjSEhOei0zRDVVSXg2RW9waTBvUTFmUlFmV3pETXBpNmhsaHhTUkN1MzhsR2xOemtTdmpLaXN0TlEwTmp5dkJyVVRZM3BQYXJUZ2hHUlItekJoWGYxUjNHMTVZcWRtWjlpRQ?oc=5",
+    "summary": "„Wir wollen mit allem, was wir haben, überwintern“: Baum ist heiß auf Pokalfight&nbsp;&nbsp;Augsburger Allgemeine",
+    "published": "2026-12-01T14:29:45+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "81d73af5c1e5e45d",
+    "title": "Wieder Einbruch in Bochumer Vereinsheim: Kamera und Bewegungsmelder vertreiben Täter - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPellyLWZLR1l3aHY5a0dXQl83elhPTWlJVFhKRFN3MXIxdWNtTkVsNWlfdkx6SmVEZ1FlTzB1bE8wMHNRclh6SVJRWUs3OE1rOWtHXzlRN0owbDVUX25rZWRQRjd2Y2JHaUZTSmFndnhtdTZ4VjVjYl9pZmhKM3Q2UFk3Yi1FQUFLa08yWTNLMDJFbFdsdXU5UUZmd24tR2FPWWotdDFld3g5UEd3NEdtdWNqeXJzVy1tYzJZV0ZZOXhZQ2xrM0lidjRyZk1KY0VRRnNEanZVTFM4NjVNU0ZFY2xENA?oc=5",
+    "summary": "Wieder Einbruch in Bochumer Vereinsheim: Kamera und Bewegungsmelder vertreiben Täter&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T14:11:59+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "5a92dfd62e23d695",
+    "title": "VfL Bochum: Uwe Rösler heiß auf die Pokal-Sensation – \"Krasse Außenseiter, aber ...\" - RevierSport online",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNGViWFFneG1vQjhJLWQzSU94Y2RlX1FnOEg4OU4zS2VOYy0wTWp6enRrWmtyMF92T0prVHRoMTFaMncyVExnaVZ4S2hTMjRXNVRhRkxVSkN2eWcwUWJ3U3lIU0JhMmhyeFNBVGZwdXVNeG9mN3dNa3E2RVVYUWlLMkJpNk9hWlAxSGoySjQ1YVNaNEtnSFprZVNSLTVneHN1czlnVW5ZeS1MakJwYUQtVG05M0RWSWczVVlRVU9pNkFHbGFKVWQ0dXNJRkw?oc=5",
+    "summary": "VfL Bochum: Uwe Rösler heiß auf die Pokal-Sensation – \"Krasse Außenseiter, aber ...\"&nbsp;&nbsp;RevierSport online",
+    "published": "2026-12-01T14:07:56+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "9eb924a15924f90c",
+    "title": "Hallenstadtmeisterschaft: 50 Teams spielen mit - ein Kreisligist ausgeschlossen - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2c4NjN1ME1WNWd4S0pmTTd5WDdJZnprTEwyUFB2TGd2MmRqODRNd3h4RDFtdzNWWkVqNmxKUnVWdTliVEtCOXVXQlpXZk8wWTM5TUNkalRzTlBIRXhGbTdtM3Y3Q0JWMDJzTm1fNzVzN24taXdyd3REbHpQczJFR2ZkTnRLa3ZSV2RvZktXU3JyLW00Si1MQ3drcDFYNThLT2ZkZlNKdnJ0ZWk3dzZnQml3dDhmVmNWVkNGbjdJaXB6WWU3c1A1SjNnbzE5SWptQlU5a3BvQlo?oc=5",
+    "summary": "Hallenstadtmeisterschaft: 50 Teams spielen mit - ein Kreisligist ausgeschlossen&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T14:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "74764b23930148d8",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Aachener Zeitung",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXo2M1pLcUt0ZkVZMmVwU2FHY0VudS16TW1fQkNaVEtiemI4U3dHY085RzlpTFJnY0NBemNfM0tqVlpYU3YyRFk0MWMwVUgyLWhJZWM3RUc2SWIyU2tNaGRnSjJBcndyWU4xam9oOU1xMnlCUTBwVzl1WUJNUnRDNXdXaGhCTHJEWmRTVGpwaE5kWm54blFIempPeW5wdlA4OWp3Mng5VDBQLVlFbjJKUF9UYlFGZElQcjFJ?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Aachener Zeitung",
+    "published": "2026-12-01T13:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "1f30ecaead448402",
+    "title": "Augsburg vor DFB-Pokal in Bochum: \"Hat jeder Bock drauf\" - Abendzeitung München",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObERvZEVlbnhDS1JpcXlSWWY4MU9DU25PN1JBMkh0OTVSLW1lb1R6N1g0eW5LeUxNaDkybE5CNU1nYXg0aFFVMnFhaEdjOENDMk5hTUR6Zzd6QlR6bGtGSUx3OUNLR2FTRjVOelZDdzZybDBpT0pBTEdya1lBc3pBR0VLTThPSk4wRXpKVU5NMjZldkcwYmNPVFlOZUdqdkRtalFabDhsSFduWUpnUUFxZ3RGSmVBUXVN?oc=5",
+    "summary": "Augsburg vor DFB-Pokal in Bochum: \"Hat jeder Bock drauf\"&nbsp;&nbsp;Abendzeitung München",
+    "published": "2026-12-01T13:27:40+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "5304bcf6a0b7d1b3",
+    "title": "Revanche für 2025?: Augsburg heiß auf Pokalfight in Bochum: „Jeder Bock drauf“ - Allgäuer Zeitung",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUE83cXQ0TTNHZWh4WlBFbWs4ZTg4Sml5akc0UnNISjlOZm1vTktyV053clVGbXlsMTJpbnZNYW9iRVhhTDA3eGNjOUNlLURKUURKMWl2cUxMeUdDbWR1UTB6ZDRrc3dXNmFlRmRsRTFjWkxCTEgzZjhNX0I0alFwZWRpM0VTOVRzYmpRWFpETnJrbXhWYnYtTjdCMU5OWHFfV0RQV0w0YmZJNmNUYTR5NmlaUXoyNF9kWFN6Z2VBMA?oc=5",
+    "summary": "Revanche für 2025?: Augsburg heiß auf Pokalfight in Bochum: „Jeder Bock drauf“&nbsp;&nbsp;Allgäuer Zeitung",
+    "published": "2026-12-01T13:27:40+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "9b06fc65056397da",
+    "title": "Mehr Kinder können schwimmen lernen: Bochumer Verein eröffnet zweite Traglufthalle - WAZ | Westdeutsche Allgemeine Zeitung",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdkxhb1VLbDloT3Q4ck01a1F6TXJTd25rMGdLQVJKNmRzLUJiYnhRb01WSHpWeHpkZWxreklEOVRQX1htR0M5TmZ1MXRsT1VFbnBnejEzQ1A4aWJyY2xhWmd5QXBid19lbmFBMHlISGNVdnFkRHpNMEdBNlZ4TUlocWlkR3RvZHo4czhTbGZmaTNlOVVjQjVCUWNKb25pTXNmRC0wZ0tIWS02NUVyaUNORFluQkRIa1FYYnhWTF95bHRDLUtSdUFtdzZYRHZwVHdrd0xIcnhPVlJwUnYxV0NiRUJ3?oc=5",
+    "summary": "Mehr Kinder können schwimmen lernen: Bochumer Verein eröffnet zweite Traglufthalle&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
+    "published": "2026-12-01T12:59:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "abd564a9a1960afb",
+    "title": "Bestürzung über Ford-Aus: Kann Bochum jetzt zum Vorbild für Köln werden? - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGNsVEUxUUJ6eVVSZExPS1BTd2ZnWTJVc2M2LXZhLTZsN3lNeWlXZlpJRkxaZmVCNmxoU1VrUkotbWFSS3Y0Y0lfeWV4VGFsQ0p4aEZaUlVPRWJQR2VfNW9MWHRIcEJzUnNvRk9mQ3BrWC1TalpHTmVPcTV4MXBYRS14V25EYWJPT3BvbHRndk13MlJXN2FCeHo2YnBUS3JaeFlib2dvSVlUeDVnRWNwUEpZQVB2ajEzbGp5NEFJZng?oc=5",
+    "summary": "Bestürzung über Ford-Aus: Kann Bochum jetzt zum Vorbild für Köln werden?&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T12:48:53+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "552c16de9c2ad9c1",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Wochenblatt.de",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkJYN25Uckt2Sk0ydVJQWVRvenRGTG5rbWxWeEd2Z21BdG1JMjhoNFlwNzFJZE5zTlhYYk14WmRXT1ZsWVluazM5ZjdSR3BLRUlRVjFoeDlMeEZNSGFPREh0ME5QalMzay1vYkxWN1E4Y2huLUpYdV9PTjEwak93SzFLMHFoOGZUMjZYc21jcFVHUUpRRld1T3YxaFN4N1ZrT2wxRDhET3VLSmQyVC12bno2SC1TMkU?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Wochenblatt.de",
+    "published": "2026-12-01T12:46:33+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "40b03c1f0073568b",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - WELT",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV3M5YUVjQlp4SHd5VVd6Q1JTVVh4bkF3T2Z5UWg0SHJoclpzYUl0WWxJbmViaU1feHN6ZE9DeXVzQUduVVNyb1phTmpSaV8wb19yUmdYMnR5R3FpVFhMWDNwb1V3a0c1UjRtcGc5WHB5RWRscFZOZDNyNXpaUzNYTkpXU0NIU1EyZFppRVd2VmRvZnYtbVFHd1Mwd0tYNVQtWkw1YXRMSUFBWkpJTDR6U0pLeTZibHVvbTJiSWZta3VvUURqdGlfMkIzNVJQRm9GMXc?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;WELT",
+    "published": "2026-12-01T12:43:47+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "d938fbe0c6581937",
+    "title": "Achtelfinale: DFB-Pokal – Zweitligist Bochum plant die nächste Überraschung - Neue Presse Coburg",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNmoyajR2WTQxbjdlOW84cWxseTFzNXVub2FoRnJkZUxfcVFlSk1TU25FLVlXV0hQUWc5c2xPQ1BVeElJVl9VUXZkYkdBWV8wN1BFemlMTHpzbE1uOWJKMFE2LXpMNVZ1TVoyNlVEaXFwQWt1OEdNNk9MZ2VNVVRDU29IakswRkk5WVpXZ19sMWtOV2VfSDlXbDRjMkd5NzA4eFZmbTlETzlfb0tPenRYZkxnZVkyZ0NCMDVFc0xLQk4zZGlxSi1lMGJVZnRJZWFtMWF5R25HbVpVLWhkblVkQTFn?oc=5",
+    "summary": "Achtelfinale: DFB-Pokal – Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Neue Presse Coburg",
+    "published": "2026-12-01T12:40:51+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "074a005485b6df3f",
+    "title": "Achtelfinale: DFB-Pokal – Zweitligist Bochum plant die nächste Überraschung - Frankenpost",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObGVydnR6Y0ZRNjlyWnF6YkNHaUZhekVyb05oZk9aT2pYdzVHVXJqTVNxMl9pc2pVSUpqczlFUmpUdGNWMmhHWEhwQTdCdTNTOWdfNDBaZzRYWTJDVUpvXzh6R2lsYXg1VTRQaERMSV90dVozSUViTDBraE9aTWVrcFdoZnM5V2R0eFpKdUtoMld1VlJMeWljeklaMDUtRlFZSXVWZFdhUFZfWU9WbFJtM1ZiVFZtenRDeHFrTTJKaW5aczNNN204TGladzY3WkZEYmI0TnJ0azYtYzJ3dGE2TFFGSjQ?oc=5",
+    "summary": "Achtelfinale: DFB-Pokal – Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Frankenpost",
+    "published": "2026-12-01T12:40:51+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "127294bc19d4a339",
+    "title": "Achtelfinale: DFB-Pokal – Zweitligist Bochum plant die nächste Überraschung - inSüdthüringen",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZFhvZWdLVDh2RTQzaVRYV0ZsTHZqWHE2XzFxQnlTa1ROSk1YcXo2Vnl6VlBrR2VhbEVSc29mdlZ1WmcxaGZtS3F3WDBISmhfTks5RC0zaWx2ZzFRaS1KeXFuQ3RxMjRHOXZDTm1xeEhZdl9hUVNranBraFlQVS1kTnhBWklfTVpDc3J5TWk5T25Pb1ZVT3VqcDM1SkN0c0FPRzkxUTNRSGQ4VDhyeFBINGRBb2ZRMHlLak84T000cFc4SDJIdXZnbEgxV0IyeHhVeWI3cWs2ckdyZmhvZ29iLW9YNW5KNEFnZGFR?oc=5",
+    "summary": "Achtelfinale: DFB-Pokal – Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;inSüdthüringen",
+    "published": "2026-12-01T12:40:51+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "59cfeb3181e27e19",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Pnp.de",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSmlqSFc3RU8xUmhZSzdLMW5RXy1WWlctRUxZRWY1N1k2ZzY0SWM2Q21vQ1F2cWduRkhrcW5ITXUwU2x3OG1ObF9iZFBOaDRORGFsWVQ0M0Jqb2VBWV9HMENwVjhDbGMxanZqSHV6SjkybU4yV21WN1prbVlvcTRGQlMzbW1LQzFVa3V5U2ZtdWxLeWdaMVh5SUh3MGloNXlfMktsUHhTWkZfcVFR?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Pnp.de",
+    "published": "2026-12-01T12:38:15+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "74afcf8a2cadc09c",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Onetz",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRG5BZTZ1NThfVXgtLUJobzhtNHNZcDhHR3oxVmtzY2w0U1dyaExvaTBZc2ZRZHNKSkx4R1NFaUhiOEtwVWVUWHN5RFJWWDZsTHVUbTlLR2Z5cFJLUWxjZk5wRGVHV2hnTUdaWm9oMWRJbUN1dkJRQ1VucnJmRzQ2V2JodVhrVVlMdzB6bnhLR1RGYzJXSTA1MlgwVmgtNHA5?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Onetz",
+    "published": "2026-12-01T12:36:58+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "037fce6ab5df8970",
+    "title": "Nordrhein-Westfalen: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - n-tv.de",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaU9Sbm52dDFzTEktSGs4RlFJUHVFdlRlc3ZCSk54cFFwMC00a29WRnpSMFJ6MWl1d241MVZzQnhiUUR3V3ZPSGc1WEx4X0VfZlZLQzMxN2sxNjU2d2xxV3Q3Q0ttdk9BRWZZN3dHMHRuS3NZRmxrbExhRHBfMjM3d19NSURfTXU3RDdzVXJ0SGk4S0dYckdOM1Y2eUhwcUpYSkdENmpEQzNqZHJlakRVajUtWl9HcmFCZHo1SzBiRHN5TFlGMFdn?oc=5",
+    "summary": "Nordrhein-Westfalen: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;n-tv.de",
+    "published": "2026-12-01T12:36:42+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "3ca0370818927c45",
+    "title": "Achtelfinale - DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Bayern - SZ.de - SZ.de",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORUNaVkZGUGtwMm9xMXBFMXZqTWx1cmJZQWJMUjFvckpjcklOS0JaTTRIYjlyUENVSTZaR3hBUEFsWmdYOW5oT3dtOUE4UVpUYVBiV25nZUFpSDV3bHpaaXZhZnNod2ZhcFFhQmVvYTlRMGtEcGhMeFlac2pYTC1rU3lwcXhhdS1NMXp1Vlo4Q0tuS0s3Z0haRlNQTEVSRE5NUDJRLWl3S3JXMWI4cFUxSDR5TnhjM2ZQX0FLd1B6cGFOS2FKTGlUQ1FoQzhmTDNpZDd2bUZrbXZPcFZCMzJKMWxzRnpYaTR5SU1YUm94OA?oc=5",
+    "summary": "Achtelfinale - DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Bayern - SZ.de&nbsp;&nbsp;SZ.de",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "7bd6deece918189c",
+    "title": "Achtelfinale: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - STERN.de",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVGwwYXpFVnpTWXA2X0oxZUhqOG5QUk1HelduYTF1eUlWWS15X01ZMEoyU1hzeHlXX0Fkd0p6LVRHLTdYV0FYNnpYVzJJWnBJeW9uOFR0dktEOU90YjBKc3NTRnBmcDNwazBYNUJUWU1aNHFvVUE0aEJhMG5pa1ZaUGMtUWJrSldXa3V5cmQ3STFCRzJNWWFNSFRUcXdzb19HY3hEa3JQTWNURjZITzFDaDZmcF9XMzZKUFNub0w2LUotcjBlcVRYMWF0dC0xa3R4aUFCV01USQ?oc=5",
+    "summary": "Achtelfinale: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;STERN.de",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "a5016866fe12d68f",
+    "title": "Achtelfinale: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - DIE ZEIT",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMFlRMVpyRW5zcjEzZVZGTnlDakRfMGdmbkdVaTI3LVBKNTZVLTQyTjBYWFJTYWdGOTJiRVlKZFZFZ25IdXZLVGtYaE5MXzhqZ01JNk5rN08zUklWOW0xQjNWOFJia2RhQnpMN0ZNcVJIdElqVk8zc0YzWFNLa1lKUDk5M3VFdnR6Qm9tdU5JeGZNU1VxNGg4VFhoQXJTQQ?oc=5",
+    "summary": "Achtelfinale: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;DIE ZEIT",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "d9d903d1706e9e22",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Mindener Tageblatt",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOGxEUXdMZnlmNTdJdllHd2hxRGJrSk1SQlNpQTlUUXd4RUVWSFV2UHNQTFZSbDRPUFhXVmNUQUlKeUJIb1JqWFVrOE1CQ3J3bFNnajRsWkpBYU1lUEhkWng0UFRLaVZEa2wyRVpGcllHRW1nN3Q3Z1d2a1ZyUC1yZ0VxNWNEZXpnMnlVX0dTQTc4UjNsNHBnT19CU1Z6WjdnYkJBNXpNektLczMz?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Mindener Tageblatt",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "0721df1d19dd9d1e",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Neue Westfälische",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEpIdk55emxlQUo1aVM3S2dsWTFCNkdORnBqc2RXMm1mUTI5M05OMnJpbkZ1Z1FvYWY2ZFUwOTdZSEdtNjNRY1BOenJrd0RHVkF1bFBmelhDemk1Ni1SaDBzSHd1UVFucDFmY0JDR0lYOHhQYnpfR2lZQ25sQXAxa3RYRmdlZ0NYSU0wemlyM3JRbFg2aHlHdEZvQm43RUFPdkxVWDBrMXVINHR4UlE?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Neue Westfälische",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "de9739dc29092545",
+    "title": "Achtelfinale: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Augsburger Allgemeine",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXBTc191YTl3SGJhR3NiWjNuMk5JUVFOSVJIUUdTT29rSEdjOUlhNTFRUExuamp4eTdqa2xDQWs2eGhSVHpYM0ZZVUJLcHZTVHpDQWExenNVR0VkdU1SSk9EVWYwWjFkMVc4YW9JOUE4NGg5X1ROZWNaRURJYlhRSGlsdDRzMVp5ZjJ1SkQxVFZzVzNGS2VWemktMXIyUzBGLVZQWXU4Z3RUUENFTGc3VlNQVlhEUXRzZi1nRndfc055RnpIWEVv?oc=5",
+    "summary": "Achtelfinale: DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Augsburger Allgemeine",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "2272723245350101",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Abendzeitung München",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNd2o1VHJfQUFCbGxzTGF5VWw0U1NPMC0wVTRzUktsRk1lZzRZVklycF9PYy16ZkNPS1UtT19YOTdCOXBIOTJHa2RLQkpONDd6SjlvOHlKU2VycklVQm9hRUl5MjRtdHVlQTliZXNCNVlzTUtlUkxuX2pfa3JJWFp1VGJtbUtsckwzcUF4a2tiT1FzV1JoajF5N1NybWpUX1MwUFM4dEEyTnBEZXp4c0dEV3pkeGNUSVQ2aVAzZnlFRnJ3am8?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Abendzeitung München",
+    "published": "2026-12-01T12:35:38+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4aafe8ed4d3be26d",
+    "title": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung - Westdeutsche Zeitung",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWVnOFkwaXMtMkJsb0pTZUlMLVV0T3V1YW52b2xjVTNTc2xCNlpHd2c2eXJHVTV5YnB6Zjh2QVdCN0xFdzBPMWhoLXRvQ1lQanpvaGRsVjFIMU5ZUkltZ2Y0NDVIWDM2WDREODlKSDlNZXRVbEp3eFhpV3hJZmVUNUk2NDExTXZza2ROemZQZ0o2WnRtWUc1RkstV1pzUQ?oc=5",
+    "summary": "DFB-Pokal: Zweitligist Bochum plant die nächste Überraschung&nbsp;&nbsp;Westdeutsche Zeitung",
+    "published": "2026-12-01T12:35:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "40102535aa039f0f",
+    "title": "Akafö-Weihnachtsmarkt am Beckmanns Hof - Bochum Tourismus",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWlJEN2E1Y1hhS00xUjIyNTRodGtTWmhiSmRIVGpwTjI0LWpwanN3NDEyamFCc3J5akVCQ0RDNC0xbFJSSWFNQk4xejFUWlpwNWlGN05aaF9nWTRxZGptajNxWWVvSVFsTjVuVmtlY011RmxUZ3FSQlVZUGp0a3Fla2pCRU1wbkctZ0JwbTQ4SGc2T3ZoOEdPYg?oc=5",
+    "summary": "Akafö-Weihnachtsmarkt am Beckmanns Hof&nbsp;&nbsp;Bochum Tourismus",
+    "published": "2026-12-01T12:08:10+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "73b3cd5e3183644c",
+    "title": "Vodafone-Störung in Bochum: Reparatur soll im Laufe des Dienstags fertig sein – mutmaßlicher Kabeldiebstahl - Nacionale",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnFLaUZBVEtSRnFpZkxVZy1JUXhWQlZDQ05pcmd4OG1OUTF5NWQ3SzlNWFN6Y0dsdzBLSUdadVVoQzNDMXBQUDg0Tm9JZkFER2t4d0NCWnczeGlEX0U2U2RFZ0JnazFmMVZxcDRpTGNpRFdpa3RoeFRLbFoteEtfRHNsVEJUb2FwcUZmTmtsdlZUYUdzOTNtMFJ4NTR6QXdWNFBEb0lFanNoWWs0RTh3eE5KNmxTU0k?oc=5",
+    "summary": "Vodafone-Störung in Bochum: Reparatur soll im Laufe des Dienstags fertig sein – mutmaßlicher Kabeldiebstahl&nbsp;&nbsp;Nacionale",
+    "published": "2026-12-01T11:45:05+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "1f289cfcfcb33e1a",
+    "title": "Du willst 1.FC Nürnberg vs. VfL Bochum als VIP erleben? - FuPa ⚽️",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXdpTE5QSDNmdmF6RFBCV0pEcUpMenpMQ0ZNLXotYXktUWR5WWotamwwWmtZdUhxOWkzZDRIaEdjSFFaSmxMN2hESjh2bzN0cWM2SGRBcklJbzNMUHZraWQ3NUZxU3lmYlRDLThHSkRXbVVmWVZyYUY0eGZUUVhlaDA4YkxiSXFHWHA2M28tcTY?oc=5",
+    "summary": "Du willst 1.FC Nürnberg vs. VfL Bochum als VIP erleben?&nbsp;&nbsp;FuPa ⚽️",
+    "published": "2026-12-01T10:15:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "52c7a38280dcadf8",
+    "title": "Achtelfinale im DFB-Pokal mit Bochum und Dortmund: Wer zeigt die Spiele? - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjliYWlFRU9oQy15Yy1LaGxRN2lsd05BYXQxSVZWQ29RWXBaSUpJMFprWWlmTTdHVmJmclZsOTFhWHAxRkxvNHhTT2RiN1Q1aVU4dWQxZU5PaGtmNU5DNG9ySXEzSURGWWtzNGhUTjdkc2xrald4dW9pN0szaEw1OVI2SEpfWGlWVmlyWTZBMUtPM05pOU94WnpmWEw1bXFVS2YyOTRqcnhNeklDQ2cwUFRPa1JreXlH?oc=5",
+    "summary": "Achtelfinale im DFB-Pokal mit Bochum und Dortmund: Wer zeigt die Spiele?&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T09:16:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "f3b621b513c2f313",
+    "title": "Bochum haut den FC Augsburg raus - OneFootball",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzTXhmUWp5eTc4ZHV0WkFWRWxuTGxac0N6ODRubWhxX0U0SjBISUhOYmxUU0QyMlJtNnBBRnNYenZiY3Zsdm55V2JMYmp1eFNsRGxLODMyYi12dDBWZ2V5X0lTNVpIODdIckZLc3l4b19IdGIzR1ppOTVJQ2plUVk?oc=5",
+    "summary": "Bochum haut den FC Augsburg raus&nbsp;&nbsp;OneFootball",
+    "published": "2026-12-01T08:44:07+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "13ef0744a05600fe",
+    "title": "Kurz vor Weihnachten läuft dieses FCM-Spiel im Free-TV - Magdeburg Blau-Weiß",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWTg0VDJnTTFPX1p0NXRZUUQ0azQ3Z3d6NXZrTk5hd1FEUGtfZUlUbk9RTVBwazlmclVzMmMzWEREdGRURFg2enAxQ3RCX01IcHVTMG1jS19BaXZqa1dhZmEweW1CRFRReVptZng0LS1JTTdGV3NOUW9JNV92Wmc4bDNyZnJzVXZ0WjU1ZkJQUEZUSmlieC1BaUlB?oc=5",
+    "summary": "Kurz vor Weihnachten läuft dieses FCM-Spiel im Free-TV&nbsp;&nbsp;Magdeburg Blau-Weiß",
+    "published": "2026-12-01T08:23:25+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "7bb271c0bdd929a5",
+    "title": "Weihnachtsmarkt Bochum: Viel Essen und Getränke – wer verkauft da noch Kerzen und Co.? - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSzEyYW4zdE5JNXJRdUhKNFNST2RIWkttMGplcWxFUHZmSFk2ZGJtZDVHdjUwRUpWMkpVSkJCOGpDWjB5ajVJaVdnVmtGNDBSb2MxQ0o2U2Fyc2xsUG1zQjZ1Q3pQUzc2T2g3UktBSGhyOFI1MjJhby1OV195RkZNdGJfcWFhTGdfazZUQVlDYTRKajJqWkFHclR0RjI2UEZHS1VxajI2LVdFamJTTkVnV0VWY1NKckVCMzlqT01jci1uZXkzMkN4NHhZVjloX3Y5bUc3Uw?oc=5",
+    "summary": "Weihnachtsmarkt Bochum: Viel Essen und Getränke – wer verkauft da noch Kerzen und Co.?&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T08:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "0af7c12f8dfe46c5",
+    "title": "Störung bei der Bahn in und um Essen - Kabel durchtrennt - Radio Essen",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVk4UmJ1NW5UR3EzX28wc2NQX2Q5WExzWldqcjhLV0Z0RzBJZ3ZRcVVONWJ1U1ZtTWx2WUMyYmRsSkpKM1cySk01TENZRFg1b3lUWEh6cW5HVWl5MmpFa0xSbnpqUTFiaFhLdFFJczBvN0Y5TEJ3NmZSQ25QdF94eFd0V2htN1ZOXzNrZjNQbzFOZ1ZfWG0wQ2RwUF9Fdw?oc=5",
+    "summary": "Störung bei der Bahn in und um Essen - Kabel durchtrennt&nbsp;&nbsp;Radio Essen",
+    "published": "2026-12-01T07:17:33+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "d7c14f3712fe8c38",
+    "title": "AWO Bochum sammelt Weihnachtsgeschenke für Wohnungslose - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelZrQ2RBa3E0SzFTeXNOZ0J2Q19RVm1xOTdWVkJkUUU5T1NPM192N1dZbDB0WnYzaDF2ZjBlaVF0NUlWUEpQSXlRaVczS21JRW5qZm1UR1BpeUdtX29PdVZIWHJoczNLTzh2dzBWYkp1anRXRG9USmJjcFB4OEpEeVpmTGF3bDdxTUt0Wk5ONGdPLUlob3dCRjBCOFBENUtF?oc=5",
+    "summary": "AWO Bochum sammelt Weihnachtsgeschenke für Wohnungslose&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-12-01T07:10:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "e2a70a246f0c6fd7",
+    "title": "Nach dem Abschied der „Pommes-Omi“ aus Bochum: Das sind ihre Nachfolgerinnen - WAZ | Westdeutsche Allgemeine Zeitung",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLXIwR1VOd2ZfUDJYaUN0eDc5dG1jdk9zNE5Kdng0WDZXdTJVSkNINDM5RndFcjAzLW16aVRNYW50WHFmeUtrbm1PdWV2elA3Y3hnbi01cEVTeTRLNldsZTVIaHFCQ1VwZ2o5cnYyNkNnNURoeGhVams5bXVSbjRXZE50VGpXSHRhOFdHREs1T3AxQVNacXdXUlVacVF0V2RGTm01S2Y1Sm9pVG5LZHpVQXctaVR4Nm5pMTR4cVhJVFRJTHlTOU1lcg?oc=5",
+    "summary": "Nach dem Abschied der „Pommes-Omi“ aus Bochum: Das sind ihre Nachfolgerinnen&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
+    "published": "2026-12-01T07:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "92e1ccf72e39a33f",
+    "title": "Vodafone-Störung in Bochum - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XWEtDNWFCUU5aZnBnSE1UTTBJZ2lXakpleENBTlJxeDkzendkRDQ2TGFMSjJKcUdJNTdXOG9mNkcxMWM4R2FWTGtiaElpd3ZZNTk3Mk9uZEg2dV9uV0tRaVRnYkdBTnBLTWd4dGM2WHR4WEtpSURnT3hn?oc=5",
+    "summary": "Vodafone-Störung in Bochum&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-12-01T06:57:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "676323ba0ee55549",
+    "title": "THW Witten droht Umzug nach Bochum - Radio Ennepe Ruhr",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUtFaGdXYXdjcFZ4UFJRYjZXTUUzYmJHMlN2SjN1al9DWGdmN2VUaG9IN0pFTk9VZVZ5ZmpGbHE5UVdSMWdLVDYyY3N2NmZtUGY4aXNPdnJQOFQ0Wjg4SFlRejFLcWhMOHNKNDZXZ0dfam1KaWhvYWZZWjF3UE9JSUd3RHRNdDNl?oc=5",
+    "summary": "THW Witten droht Umzug nach Bochum&nbsp;&nbsp;Radio Ennepe Ruhr",
+    "published": "2026-12-01T06:57:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "c24e2f2b6fe09180",
+    "title": "Beratung zum Welt-AIDS-Tag in Bochum - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTlBb0ZJY1BMM1NiVDBoU193eHJuaUJJcVlVMnVKYjk2TFRRdTFMRGJCVExjbEZsVWxMdFZRdTQ3bGVXaE9QZEtrOVV2clhjVVd3SG13aHhMQkNuTjhXYk1ZcDlxUzBXSlAwc2lFdVdoZnY5eldlNVk5VnhIQndEb2JYQ1VTdw?oc=5",
+    "summary": "Beratung zum Welt-AIDS-Tag in Bochum&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-12-01T06:43:37+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4cb10640215f90f2",
+    "title": "VfL Bochum: Bilanz gegen Augsburg ohnehin positiv, doch der Pokal sticht heraus - RevierSport online",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmxrcEFiNE5YSFFoNDNRdm9GSEtfbkNpM1Y1dmM4RXNTV0FHSk1xc2RlellrQmJ6TlV3V3VsbVdSWjl0eWFSQTJDSmtScHZNS2lodFJUYXU4S2lVRmVXR3ptV19wWURSOUhPRmFGWEJWeWVwMlpwa0NKV2dnVzI1ZkdqZEp4QnZyTXo0b0NGNkRzLW9zeHNGWWJQN3RlQVdNM05SdVJSRG1JaHk3RHpLM0g5OEJCVFJ5N3ZGVDFPZkZqbTh5X2ltc1FR?oc=5",
+    "summary": "VfL Bochum: Bilanz gegen Augsburg ohnehin positiv, doch der Pokal sticht heraus&nbsp;&nbsp;RevierSport online",
+    "published": "2026-12-01T06:07:53+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "735cb7eacdf66ea1",
+    "title": "Bahnstörung am Dienstagmorgen in Bochum - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRFhucjc4OS1qQmY5YXgwbUlHbkZFUTdWSjM5ZnRjVlYtLThxcDRDbjdiLUZEUWFkcDBlUVBDUmxYVl9oT0J4RjhuZ1ZaOXdYZE1iZjdKMURrY19OT20xSERsLWxON3NzUkpyTm1QRkFaZURVLVlCSjNyZ19uWC1HMWs2dGtiN2lyd2FF?oc=5",
+    "summary": "Bahnstörung am Dienstagmorgen in Bochum&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-12-01T06:02:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "acedc43e5ece22b6",
+    "title": "„Ich bin wütend“: Bochumer ärgert sich über illegale Müllhalde in seinem Viertel - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXhrTlU3Q2hjanQ4UHpFQWw2RVVpdFJrSk1QRmZIbUIwUkRoLUNqY1dPNDVFWWtRaUlDSXZ5aklYOEV0aW9KSHlrbzdBVHRjdGhjUUZNZVZhcFZlMV9jNlZUOEZqcjRVbHJ6VktVeFpreXBPTU9OcGJ5TDRweGpSS3lsSE5KQ0ZhSjZmUGJkSE5UTXE1aW1LWHNWQnpXSDdfc05LbGlZQlZBN2ZSSzdWMXFFMDJkRW1yaWVvdGk1eEd5WnRLQTVoUHkxejBhTWUxYVJR?oc=5",
+    "summary": "„Ich bin wütend“: Bochumer ärgert sich über illegale Müllhalde in seinem Viertel&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T06:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "acfdf03e1d81d22e",
+    "title": "Videoüberwachung in der Innenstadt von Bochum – So soll sie umgesetzt werden - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXVOREdWVmNwOFRIbDNvbXY2NlZEMFRhVGFPR0ZNYXZRdzd0anNZSEVFRk5fX3BUUG1Xblc0OHlYN1VXbjBsX1BvTnhvU2ItNnE3RFBocFdSOFpjYVllZ2dIQkNHeUJvVlpWOXVHUEE3VlcyUUYtVnJGNW1VNExKb25OelhmNWZzV2RCUE1rbGJySzVDT2NHT1RfUjc1MC1qNGU3OXA0YTZDcnVJdXd5WVNobzhPVS1yXy1nUTdGYlhQT2hkQzhtMHBn?oc=5",
+    "summary": "Videoüberwachung in der Innenstadt von Bochum – So soll sie umgesetzt werden&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T05:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4ee7ccb7b67f7351",
+    "title": "Timo Horn wieder der Retter des VfL Bochum: Wie er sein Torwartspiel verändert hat - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeE5hTkZUclJZcklHZzU2NklQbXdVdV9HbFktMkswSS1NMnItS2U1OUdBQXlBY1NVWU1vaDRjel96NHJ6eGVPcW03bDQtV19CeE9JR0E2R1YwMDl0akdocko4cXhHS2xwc0N0VXVnNWVkSkRJUnZ3WFdvVUNxSWpQSHJfdUQ5UGhVNHhHMHFlSWNtUWNob24tRW1EYXFtQkhqWGVGeS1OeVNZQTdFNHMxYUd2cHBjUjIzdHd6Vlp5MW1lenIyX2F0cndOVDBuVUdL?oc=5",
+    "summary": "Timo Horn wieder der Retter des VfL Bochum: Wie er sein Torwartspiel verändert hat&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T04:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "c82f59f59f6bcc67",
+    "title": "Gute Nachrichten zum Haushalt in Bochum: Hier soll die Stadt nun doch nicht sparen - WAZ",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLVcxZW5yWUZjUGV1ZlVHbDg4VjFiLXh4TWJ0N2lvc1A3RE5RVDZ4dGR0MHpjZFBBLW0xMXlxT0VMT3VhblJrNlNobFg5V2dIU25xV0MyQ1ZJanI0VXdNbWNyVFFmSDNiZjZoNFdPQ0JBSE9DbFg3S1MzMGtreFVTeGt6ekE1U0pFSE5rS2J4eTliYW1LcHFGaC1ra1Y0Z09wQ3NPUkFFRndNbTROOFQ1bXJlQlZDbzhsZ2FwOXRLMnRPMUR6MF9jSmpsYUswNHlBZFNJ?oc=5",
+    "summary": "Gute Nachrichten zum Haushalt in Bochum: Hier soll die Stadt nun doch nicht sparen&nbsp;&nbsp;WAZ",
+    "published": "2026-12-01T04:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "4cf4464b24d5c8c9",
+    "title": "Täter flüchtet nach Raub auf Tankstelle in Herne - Zeugen gesucht - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU0NQMks4Y184TXlVYnI5bmh6eFZRTl8xZUtpVXl6ZnMtYTVvNkh2TUJKU0FWVmVPeVVTbEstVTZTcUhrMXlTME4xeUo5X050MkZqcFVfeURHa2RxLTE2Sk93WkpIQU9BYm14WURnSV9ldmc1TENXNkVVMVJNX2M0VzhDQ3hfbF9RZUNIUGdsV0lOWHRkb0hxUTFlUWt3U1YzMUE?oc=5",
+    "summary": "Täter flüchtet nach Raub auf Tankstelle in Herne - Zeugen gesucht&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-12-01T02:54:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "45fe5f0b77bf665a",
+    "title": "Update zur Vermisstenfahndung: Friedel H. ist wieder da! - Radio Herne",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU1pfNjVMMUUyZjJ2RlN3Y0FkY3BtM0RUbzl0Nmd1NXVCdjNEbmc4T3NCa3dwa1BHRDRkdDdEa000Q2laZ3BzaFZZMzgwNzZLUGd0WDFTdG5ubEVUUTM0dkxIUVhCOWlwUExTWWxTRXpJbDRDRFV2cE1uUEhONm9pc1dWTkdpMUtXcElURnpieEE5NWVsM1ZEeE1Xaw?oc=5",
+    "summary": "Update zur Vermisstenfahndung: Friedel H. ist wieder da!&nbsp;&nbsp;Radio Herne",
+    "published": "2026-11-30T21:50:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
+    "id": "a2375a950843b3be",
+    "title": "VfL Bochum: Philipp Hofmanns Pokal-Bilanz macht Lust auf mehr - RevierSport online",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOU44RExpU19UUEVySUJOQVdnM1paR2FEUTA2ZVEtZmZpVkx3aERLQlJidFdfQ0NjV0ZlVjFUc2hnRjFVcFJ1QkZUMF9JTGpOR1lib0FfUDhGNHlhVml1NTVWaUNQTHMyUXpFb3BYLUo2TUJMQ0dlMTBmbDJPSmxEdWI0LTFYcFZleXJZTExsdTZEamltS2FWZXlCYTN0OE5WM0R3bm1Tcl9Rd05zeElNaG5SWTktaTNLZm5B?oc=5",
+    "summary": "VfL Bochum: Philipp Hofmanns Pokal-Bilanz macht Lust auf mehr&nbsp;&nbsp;RevierSport online",
+    "published": "2026-11-30T18:07:47+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
     "id": "e1f203a09884d7da",
     "title": "Nach Schlägerei in Bochumer Freibad: Sicherheitskosten haben sich mehr als verdoppelt - WAZ",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMjBhMzNKZUxGQjdWcTF2bk5RY1pfaWQxOXlIbjdveHpEbjdDakxjMzRvYjNUSm83VTM3SDNRLWU2bVdOODhaSVQzcGFZWXMxX2hZNUpTNGFTZ0FPc2ZjZ3JqUExRVVFpWEs4TG5kVl83VjBjNWVNNUVUbzFFRzlsVUg3SXZ1LWo2cnhUNXhjWmM2NDFFRDNZb0VsUm12QjBFV2Y4Y2hRWThsaXRyU1VsY2FpdUR0cHdfVmZPOG9RLUhNZzdzazFYS2tJQUJSaS04enJTeWlCRGQ?oc=5",
@@ -40,6 +780,16 @@
     "first_seen": "2026-11-30T16:33:46.860948+00:00"
   },
   {
+    "id": "14d7b98220a1b6c4",
+    "title": "Österreich: Schon 6 Scorer! Ex-Bochumer steuert auf die Meisterschaft zu - RevierSport online",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUpLMjZ0RmhYNTk2aGhIdEtqUmpCQWluREdZcGl5MDlrNWZKVm1pQzNWMWhKMHhDMW1xaDB6OWxBdkZEN1h4MzI0MlQyaFNjaFY4eTdOaTVwZUNEaVpCX1QwQmU4ZUhlVnd6MTU4N0JMMUc3WWdnaVF3c2dlVldmMXhoakxTQlVCTDYtZ29mTGZFSWdrM1VMUTRBYU1jRkpjeUY4Tl9IOEt0SnRHOTZZMmphUnF3bmR6Nl9UTnM5MmtUV3c?oc=5",
+    "summary": "Österreich: Schon 6 Scorer! Ex-Bochumer steuert auf die Meisterschaft zu&nbsp;&nbsp;RevierSport online",
+    "published": "2026-11-30T15:25:39+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
     "id": "38f6a1c5bb12bf6a",
     "title": "Bochum muss sparen: CDA schlägt weniger Bezirke vor - Radio Bochum",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY3dfd2o0Uy1oc1d0bWJvb1JRT0lnajNpSUczNFA4N3JGbklrZ2RtNm9OdDNLOUVWR0lJV3FXZEY3eWtCSWItdnk1R0loM1VGZVBaRlpxWDZXdDZpc1RvM3NhQnZ2cm9pSEdITWlHZVI0aVRhWG9TWFd0Q2h3bFFiT2hvd1BrNzZsbjBidlh4QThVbTcxTk9sYy1B?oc=5",
@@ -58,6 +808,16 @@
     "source": "Google News: Bochum",
     "kind": "suche",
     "first_seen": "2026-11-30T16:33:46.860948+00:00"
+  },
+  {
+    "id": "63f930779e0f6870",
+    "title": "Weihnachtsmarkt in Trier geschlossen - die Lage im Überblick - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWRVaU1reGFlbXFVY25GNURsazZyb3haa3gxOTBLMzFWcVNzUTVWcjNsdFhpbjA4QW1Jd1hlcGR0MlhPc1plaEpVejA1VG5zWkMtSlhrajh6Mm10dG5HM3p6RTZUUEptVUFqZEx2d1FwMU5wWlMwNTZQaWduQUEwM1BvWFF4OTEyTWVFZ3NGdHpzb0syRE1kdw?oc=5",
+    "summary": "Weihnachtsmarkt in Trier geschlossen - die Lage im Überblick&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-11-30T12:58:00+00:00",
+    "source": "Google News: Bochum Innenstadt",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
   },
   {
     "id": "a9be1e7cdeced66f",
@@ -120,6 +880,16 @@
     "first_seen": "2026-11-30T16:33:46.860948+00:00"
   },
   {
+    "id": "5753e63e865bfe84",
+    "title": "Sperrung auf Zeppelindamm in Bochum - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMEZyUDhDdGQxYUloZWpOTXhFVUZNenRGQmM2T3Z0dlBIYWc0Rkg2MklPZHdiRlE2V05fejlwUU41UzFYbTZlZnlsaTZ6bjROOWNRM2pGR0dPQ05IOFh1dTZKUkJwWFE0bGN6QVJsblMyVWdyR0tSMnNiZGw0S0ZNQ3RoRTc?oc=5",
+    "summary": "Sperrung auf Zeppelindamm in Bochum&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-11-30T10:45:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
     "id": "e8fe4bf1d4c1f6e7",
     "title": "POL-BO: Räuberischer Diebstahl in Discounter: Ein Tatverdächtiger festgenommen - Zeugen gesucht - Presseportal",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZYVhJS3Rsdm9jZ1JvY2lxLVd4RWx2Ty1kVUdEekY4RjE3SGRBN3V4U2RvQkQ2d1dMZFJGVjNYQkxGWmdxUGZFNmtCSlhNLTRUSUdud1Rtc2Y0SjFuV0hIQmtSY2k?oc=5",
@@ -180,6 +950,16 @@
     "first_seen": "2026-11-30T16:33:46.860948+00:00"
   },
   {
+    "id": "2f78d43874b139fb",
+    "title": "4. Dezember: Barbaras haben freien Eintritt - Deutsches Bergbau-Museum Bochum",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4YzlqMEZRdW9rU2VkWm5HeUF0dnpmRGJOb3hqak5BMnN0Tjl5UFRHLXhWWkJOV3dJc1pKOV8tLUtEbXVxVGlxNU8tMk9vTXBz?oc=5",
+    "summary": "4. Dezember: Barbaras haben freien Eintritt&nbsp;&nbsp;Deutsches Bergbau-Museum Bochum",
+    "published": "2026-11-30T07:04:11+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
+  },
+  {
     "id": "2e56fca48ad15459",
     "title": "„Herzensangelegenheit“: Bochumerin baut ihre Hundepension von Null wieder auf - WAZ | Westdeutsche Allgemeine Zeitung",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8yb3hlWExwbFJpUUNYcVprdnFxWXRLQ2lGZlNlQUhFdTk1ZDVNX29ORktBUWxQUVpKWkMzRmpRWHlmekwzVTg1WXNsd1FTaEd1Ymo1aWxxY3B6QlBDUHlVeXNPY2g0c19rUzlVRFJrQzMwTDd5and0c1RBa0dzTXJaNkJaWXN1anA3XzdPelZuV0p4SDF1Y2p5REpOOVJvcWFra25VRTN2Y2hqdl84alN3LWQ3LVlrWGp3dlpCelhTVjhMamF3LXVB?oc=5",
@@ -198,6 +978,16 @@
     "source": "Google News: Bochum",
     "kind": "suche",
     "first_seen": "2026-11-30T16:33:46.860948+00:00"
+  },
+  {
+    "id": "bfabb1174a34ae1b",
+    "title": "Bochum-Südwest wird grüner: Neue Bäume gepflanzt - Radio Bochum",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmRDd0c4VVZzNEI0bUdSeUN1aXdnRVNybE5OcklrN2lMS3NwT0NlTDNCY2RvNnBWUktoTV91eW5uZFRielJOSDlhbW5HSVNQbHVHLVhxX1NkSE5tT0hsbFYyMjY5eDF4YmNhbTJsMkxvUmlTSlM3T1FNY3JtNl82Q3F6cHltVnd4b1hHOVRBWjVxTTcyS3hYbg?oc=5",
+    "summary": "Bochum-Südwest wird grüner: Neue Bäume gepflanzt&nbsp;&nbsp;Radio Bochum",
+    "published": "2026-11-30T06:00:00+00:00",
+    "source": "Google News: Bochum",
+    "kind": "suche",
+    "first_seen": "2026-12-01T23:26:41.919827+00:00"
   },
   {
     "id": "4bee9d720fe0ab2e",
@@ -408,795 +1198,5 @@
     "source": "Google News: Bochum",
     "kind": "suche",
     "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "4c106394b9c8305e",
-    "title": "Bochum | Kritik an Kontakt der Jusos zur Fatah-Jugend - Radio Hochstift",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOME5neXdJeDIzcHJTck9PMDgwZlczanYtWmVuYXFtOG92VXpiQTA1eUVsY244dS1qOFREa3VaLXV5OXQ5QWpUbG1oQ2pHMnVXSjdRSTQxTFBJZURxOUpnVG9LS0hYVW1Eb254ZkhVLXAtMHowRnZTQ3dWWkQwRXdPcEJJSkhiS21FdzhjRUJBRVk2Z210ZXhmcWxrNDZlRlFXZG94YUtpR3JCa1ZWSHhxa2M3SlE3UQ?oc=5",
-    "summary": "Bochum | Kritik an Kontakt der Jusos zur Fatah-Jugend&nbsp;&nbsp;Radio Hochstift",
-    "published": "2026-11-29T10:35:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "f78e2d197a77b0c5",
-    "title": "Ein früher Treffer in jeder Hälfte: St. Pauli holt gegen Bochum den dritten Saisonsieg - Kicker",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93a2dscHZXemlnMVd6b09GZmdFVU9scEhudGhyYldFcnZjYW1felQxaWUyLUFGUjdGVHdpaG9ValBpbk5mbEJ4SXBpbHI1OUdfc0d0V2NvYms3RXZtTll1bmY2b05YaVZITU5zV1pQMUI2VXJ2VzE2OE9qaFhxMlU?oc=5",
-    "summary": "Ein früher Treffer in jeder Hälfte: St. Pauli holt gegen Bochum den dritten Saisonsieg&nbsp;&nbsp;Kicker",
-    "published": "2026-11-29T10:22:53+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "34bb8d701ac08770",
-    "title": "2. Liga: Darmstadt 98 hadert nach Bochum-Pleite – \"Wir waren die gefährlichere Mannschaft\" - RevierSport online",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN0J6ZGZRa1RqaGVEM0FhMXpab1JYaUZmZkVMUERXZ0JDTXVUeG9Na0xYNzZ4UlNFSTNfTndpYTdfTWFwOXVSS2hKZmRCNXR4T0sxVTFWUzQ1cXpKN2FGa2FoWVRxZ2EyNzdGZGRNTnFXTlVaR3FGajlHT3lyOVNlUTJuVGxXYmJfb2F2cGNKbDRjYTRUV1BtX2ZXMjRfMmI0aF9nX2l3cjFpNjgzX01CUEdpTjc1TnhBTmtMRDAyc2V3cXFJbURwbGF4LTNhTVcyZVVSV3NR?oc=5",
-    "summary": "2. Liga: Darmstadt 98 hadert nach Bochum-Pleite – \"Wir waren die gefährlichere Mannschaft\"&nbsp;&nbsp;RevierSport online",
-    "published": "2026-11-29T09:37:47+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "9849438e8ee09209",
-    "title": "Viele Menschen bei DGB-Demo in Bochum: Das sind die besten Bilder - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRS1PeldUdS1aZ1NUMGc0TXFDSFRkT0RpblN3bDlVSTBUVFM3VldoMk53eFBNVUh4YjVPZzRmYWxXb0p4cFMwUS1pWmlQTlJKZHBTdWhLbjB2bFVvRHJPenQ2Q3pSR2FCVmg5RW9oUlZSS1NVRG5KRjE5dWFfamh0SEotS3ZqSU5lQy1UdE1XX2lxcnMtTkliSU5HZ1BqZWNMTzF6Qmw3SVZzZHBuMGZMTnRFZDVIWlR3cnFr?oc=5",
-    "summary": "Viele Menschen bei DGB-Demo in Bochum: Das sind die besten Bilder&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-29T09:36:59+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "03e303ed7802261c",
-    "title": "Neuer Edeka in Bochum eröffnet: Er bietet sogar mehr als nur Einkaufsware - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRm1PUXJvckF2YURQT2N5MWpUeTk4NERvM3pmNGF0WE9JeXphTGdULVlvVVdUVVlza1E0X3ZlT3BTUmllQWVtTGI2SkRwM1RFYlRDeWpFek1obG81RjVOM0FVZmZvN1hXT2o3ZlNfcTRqWGdJcktjeVBkRXNDT0NjdUlOSGQ2T09ZQTBTamJZZkJoYy1XNTBBNEg0MDNrZUFPQ0pBa2hjVURiV0NGOWVzbDF5b1hKLUE5bFVtY1BpQkhWdF9pVElz?oc=5",
-    "summary": "Neuer Edeka in Bochum eröffnet: Er bietet sogar mehr als nur Einkaufsware&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-29T08:35:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "eac3acebcf5c7a1b",
-    "title": "Parteitag in Bochum - Juso-Schelte für Klingbeil: „Du hast nicht die Eierstöcke“ - Yahoo Nachrichten",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjNiVHQ5OWcyZEpqN29RN3lIVjBqZ19KeDBqY3NhcXRFZUtIZVVpN2VyVW5RSjdqTzBWMFBQeVhwZ0N4bUtXR1dJM1dRaHoxWGpLSU9Ycy1vajlqZk45TV93RXFJMlNZUDMtMFB1TDMydDNvRXA3bE9KeUJRQkswSlhZUmVTaDVGUHpmaVpWQQ?oc=5",
-    "summary": "Parteitag in Bochum - Juso-Schelte für Klingbeil: „Du hast nicht die Eierstöcke“&nbsp;&nbsp;Yahoo Nachrichten",
-    "published": "2026-11-29T08:15:05+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "642b83f7ab7e8a8f",
-    "title": "Kita-Plätze in Bochum: Wie viele Betreuungsplätze es gibt und wo es eng wird - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWlWTlhfUDZxSVd5ZUxzZTRnam1VdDR4eDRiYXloUXBrR1BOOGZab05TaFJpZFNoSll2NWt5cDQ4S1docXdOTDhmM2UwY0psVnZGX01DR3huVjhfZ0FyekpaME5LVVlSSmttamxZWHlYQlA0N1NuNVNhVEIxSGpBOUZtd19xX3BFbjVxbVJxUUo3Y0Q4WVNmOWRDeURscUIxYTVBWldnbDhGNElmT1V4WGlhYm9qTThoT25Ia1RIOXYwYTd0YUljVDh6RXBoZw?oc=5",
-    "summary": "Kita-Plätze in Bochum: Wie viele Betreuungsplätze es gibt und wo es eng wird&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-29T08:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "19c7999fdfb3b812",
-    "title": "Wunschbaumaktion im Bürgerbüro Bochum - halloBO",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40bEx6cXFWWjlqdWVfbTN5T1BwMjliWmJUUVppRVo3Y2xvM2trd3NXX1BXb0F4SFBmNDVGTlJnV0NDaWhwNm1hV2hPQUttV1hPUVlfUWZfVl9KZWk0N1NNYS1VaHhzRk9LTW9z?oc=5",
-    "summary": "Wunschbaumaktion im Bürgerbüro Bochum&nbsp;&nbsp;halloBO",
-    "published": "2026-11-29T08:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "94a7bf68b72d194e",
-    "title": "Wednesday 13 live in Bochum - Ruhrbarone",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0Z3lfci03bnFBcGFLWVNkeDJVemU5bXdBbjBzUDYyYURGVDFubTdDckRiNFdnNkxzNkdlaWVDZFRNb3pmRF9OVnVkTXJFYkp0ckRtS3E1cGIwSU9MYnRhVURVdW1KWG9JMTBQbF9B?oc=5",
-    "summary": "Wednesday 13 live in Bochum&nbsp;&nbsp;Ruhrbarone",
-    "published": "2026-11-29T07:56:50+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "db55db1aaa6b19f0",
-    "title": "2. Bundesliga HEUTE LIVE auf Sky Sport: Übertragung des 13. SPIELTAGS - Sky.de",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa0dmNlNsY3ZFYzZxV0dsZ0V2a1ZleHhoNGpiSzJ5VEttdTZUNnhjb2gxTFR3YUIxcmlWbkhKdkpfWGs1ZTN6aEF6NlNtVVhTTmh0TDhZNTZkcDk0Wjl5MEhXdm9xSmk4M1oxLUlDS1FUUFgyWjNVcW9uM09KeWpvZ1ZWVnA2UllpUE9xb2FIaXNibWg4RDRVZllMMjI?oc=5",
-    "summary": "2. Bundesliga HEUTE LIVE auf Sky Sport: Übertragung des 13. SPIELTAGS&nbsp;&nbsp;Sky.de",
-    "published": "2026-11-29T07:28:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "0ed5d820b88a4f06",
-    "title": "Bochum braucht Geld – einige von mehr als 800 Immobilien sollen verkauft werden - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR1ZxMFZSdmQzTFlXLU53N0l4U3FqQ1JSMG9XOXl3c3Q3dVFUV0lhSl9PZU85QV8xSldtazJLeVpTYTBtM0ZJbVY3SVR5OERYM0ZqTUo0dW1PcWl1WFFuZFRWa2xfRnM0LXR3ckNMcS1EalAtU1ZwS1kwa21EbUJBdnFYM2tRaGZ4VXhUWHZWRlYzQldtNm1RSmozeWtoakZTN2lGOExiRm5Xbm5YYXczSXlwLUVEeVhaUnJNYV81RTRPT3FTUXZTeWJaQ1Jldw?oc=5",
-    "summary": "Bochum braucht Geld – einige von mehr als 800 Immobilien sollen verkauft werden&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-29T07:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "4a31d95b231474d7",
-    "title": "Bochum | Eine Frau soll her: Die Wut der Jusos auf Klingbeil - Radio Hochstift",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMWZSZ0ZyRHdtRWhfamR5dHBpblByd0FpZ3ZIMG56MjdnUnVuaHhWMGtvUDJuRjItTXpHa0t3aGpvVEdZb3dxY3R3aHNibmZVOHZ0aFkyNTcxRnlEbmdlTnR5LUd1emFuZjR5N19TZDBOTWY5YVk1LUd1aEVyRmJLQW9vR3BMMXVFYV9GOWdPbjR2YlNXX2pTZURHbG1zN2dvZmV3S2dVTmxuN0NJZmVCZFRINzJuSTJSRE01T0Zn?oc=5",
-    "summary": "Bochum | Eine Frau soll her: Die Wut der Jusos auf Klingbeil&nbsp;&nbsp;Radio Hochstift",
-    "published": "2026-11-29T06:05:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "57ba6b54a65178af",
-    "title": "Baustraße durchs Grüne in Bochum: Anwohner in Sorge – bleibt sie für immer? - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ3k2clkzVjlJU0lnV3ZsWDI2MVh0N1RFTnNwR3pyT2NNYlc1eVFMSnFlSk9XdEFER3p5SnhSakNubVFTRzRaRmdZcDhyblh1ZWd4YnRpWDU5dllLdG15N3h4RUpvelFRT1dZUTcxVElYZ3c5SG44cERlOUJDSm55WDlmaFFJcU9IcUhDSmhrd1hVLUJPTVQ3eDh2WVJVXzF4ZmtaNWRNNzhybTBkRXk3Wk83ajc0QnJ6NFdzRHdEUWdfMnY1a3N5M0Zn?oc=5",
-    "summary": "Baustraße durchs Grüne in Bochum: Anwohner in Sorge – bleibt sie für immer?&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-29T06:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "5ce675194992ad0a",
-    "title": "POL-BO: Einbrecher trifft auf Bewohner - Polizei sucht Zeugen - Presseportal",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHMUVXSlg5bnMtbFBPbmZpOFQzNXdZb3Z6Vk9UUTZ3bkJtSHJUd2hTcG5MYVNOTjRhaDdQbFNaWWxmeExtcjhlejNsdE1ic1V4YU53QWM4UHdhQV9CYl8xSF9oclA?oc=5",
-    "summary": "POL-BO: Einbrecher trifft auf Bewohner - Polizei sucht Zeugen&nbsp;&nbsp;Presseportal",
-    "published": "2026-11-29T03:53:23+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "b5cdb79314ebb8c7",
-    "title": "Einbrecher trifft auf Bewohner - Polizei sucht Zeugen - Radio Bochum",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTEpYd2hTUjhFMU5RQUNZS29wd0NXMl9SYTFpN1kxZUZlOFlFRUM4aFZzSnZ6bllwYVlMUFdBWGt6a3FDWWZmTUNUMHluaEkydzhhZU13OTllRkJHYWlFaGRwcWZ1SkVFRG9vNnNub2NDYlRSZnIwb2JVUkJnVU12czVWYVZkMXpMVVhTTVZielV5QldpenpWWGxR?oc=5",
-    "summary": "Einbrecher trifft auf Bewohner - Polizei sucht Zeugen&nbsp;&nbsp;Radio Bochum",
-    "published": "2026-11-29T03:53:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "893a57ad02221e38",
-    "title": "Schweizer stimmen über Böllerverbot ab - Radio Bochum",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeWxObGxUZ0dRMzBUYmJ4UE5ydFEtRF93UmJJRXlYeUJSbU5KMmRidHRaSmVvcGxnVlNfVFhPeF8xd2tWUXptRzBWV2VQREw2bFlONGctZnFUOE8xVUp3VV9mMF9fbUhHdmVwS2dMN2RzVWFQZ2dsNmZVUXdZUzRrUkl6dlRDUQ?oc=5",
-    "summary": "Schweizer stimmen über Böllerverbot ab&nbsp;&nbsp;Radio Bochum",
-    "published": "2026-11-29T03:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "13a27540aaef4db4",
-    "title": "Agit Kabayel schreibt mit WM-Titelverteidigung Geschichte in Düsseldorf - Radio Bochum",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1B2dDJRbGFzZm9lRWxITWZORlRRQUxTTWtEOEI3QjdlTTRBR0xNeGc3RFNNYWk4WlMyY3lKMEJTaDA1ZWRFVmxEQk42MTlpZzlTTGRkMU1ubllBbGN2Q1VkUml4RWU3Mm4wSzVJLUNRbWZnSGNmcy1EVzhGX3RLcXo2MGxTcXRQSUhwdGJjTjlBZzNrQ18xNHh3NFlJc0psWVJCVHVpRzNIRFBrTVp2RVd6d2xmZw?oc=5",
-    "summary": "Agit Kabayel schreibt mit WM-Titelverteidigung Geschichte in Düsseldorf&nbsp;&nbsp;Radio Bochum",
-    "published": "2026-11-29T00:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "2d5aa4435c71829b",
-    "title": "Live hören: VfL Bochum gegen 1. FC Heidenheim 1846 - 2. Bundesliga - sportschau.de",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPakliUEVaNGtWd1c4T1pxd2VvTHpqVnI3aFlVaTJzWllQX0ViMU1pRzdrc05yZDhGbHoxeUQwTnd4ZUU4QTh1M0FXMnZRamVhSFJhb0M0VzlMZ2ZNZVRrNlgtOWswOGpmaEt4Wndpd05BdUVldlVET0x1U0JiSjV5ZDl4VzEzdGxlbHJONWphVXpuazJ1aWozOWZlT0dLUGVsZkhuX21oUXBBb2doTXBKYUVrWHl6aFkzZUhhQ252VGVObmRIWXN0SlRMbWQtMmM1T3gtakRNU3JDcTQ?oc=5",
-    "summary": "Live hören: VfL Bochum gegen 1. FC Heidenheim 1846 - 2. Bundesliga&nbsp;&nbsp;sportschau.de",
-    "published": "2026-11-28T23:03:33+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "17c6c039e32ae563",
-    "title": "Kabayel gegen Hysa im Liveticker: Riesige Kulisse für Bochumer Boxer in Düsseldorf - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMVMtTko1ZVB5SW43UUVSeFFzR0U0M3RkUktOVVA4aHR2M0hSUnhPSEdBOGtCZFBybWFNcWtUZkdKY0M4bUc4cUlCak1KOFNHaV9xUU9BdWJwN3BYVzh2Nkl6M2dzUGlxX2FRWkY1MXFQSkY3TnlzMnBXWXh1MmtDRVNmQ2p3YU9tM1M1UlU3X1A5WmNNYlJPa3dUaHhVZG94N1NjaU14Ym1uTGFMYnRVU3ZycDBhRDlSU1FWVzhXTmVCVkhIeVdVa3k5alZycHRGSUFtWFBKR01PVzdVRFFja3Z1d3pZWmVEZEpWTQ?oc=5",
-    "summary": "Kabayel gegen Hysa im Liveticker: Riesige Kulisse für Bochumer Boxer in Düsseldorf&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T20:49:19+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "cb49beb1d64ba4cb",
-    "title": "Juso-Bundeskongress in Bochum unter dem Motto \"Mut statt Mitte\" - tagesschau.de",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ2ZaY3JCZHZYTUpObGU1TjBobjFDeF91MkFyTDdndndZdWR2TUcwNHNKOXpoa094RTZjSmJIb2VCbjVIN2VmRmxySW1QTlg1cHJaSG5BRENOb0JJNjVydzJwRDlMNGU5NXhfMHdTbw?oc=5",
-    "summary": "Juso-Bundeskongress in Bochum unter dem Motto \"Mut statt Mitte\"&nbsp;&nbsp;tagesschau.de",
-    "published": "2026-11-28T19:18:03+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "45603a13a90ffb8d",
-    "title": "VfL Bochum II: Elfmeter-Wirbel, Butscher sieht Rot – selbst der BVB-Trainer hat Zweifel - RevierSport online",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeDRvOTlwNEROZmwtdWtoNDk5OFZLdXhxWjdtSmhxSFUtQWZ6UVhkVlVEdmFHSnlEX0NLeXJTbGdBUkJJZVlsSEFLRjNDby1IXzdjV2t0eHlZeEZxNkREenhpTTdDbkMzVk9yXzBfbUkzYWNkZjNTZzIwNTFESTdCZlp2SlBPNXVHcVlhb1FpRjNuUHFidTU3ZnpjXzZENDFaN0NPaEQxQmtMdjktV1Vyc3dRMC1LYnVyaHpJcFZhMXBwdktHd1pqRG5sbnpPWUhpYnZQS1JxUmNKZ00?oc=5",
-    "summary": "VfL Bochum II: Elfmeter-Wirbel, Butscher sieht Rot – selbst der BVB-Trainer hat Zweifel&nbsp;&nbsp;RevierSport online",
-    "published": "2026-11-28T18:34:58+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "367384c5aed97de3",
-    "title": "Unbewohnbares Denkmal in Bochum steht plötzlich zum Verkauf – das ist der Preis - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaXN6TnlZd1dwZmZ4bTA1eUF4TGdYcmZGU3RYVXZrZDA5azAtODRJTnJFLVprZmFWZElsT0loRFpnTlU4N1BJY1lUX3pJRWFaWkY0c0w1NlhJTUNQdmlxZ1RyaXpsLXdFM1NWN0RpRUtldUplTmZkaGFEal80OUZ6WXVMSnJWa0RleVNrbk9Lcm1hWGpBdmVLSzBQMVhVb3RlNVQ4ZDVyNWQ5NHZncER4NFBad2M5anVRaUUwUTV5NUhZTUVrcENjeW5LWnUwWTg?oc=5",
-    "summary": "Unbewohnbares Denkmal in Bochum steht plötzlich zum Verkauf – das ist der Preis&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T18:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "fc9d3fb5c3883467",
-    "title": "Bochum feiert zwei Matchwinner und sucht die Balance - Kicker",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkI4djJEaklVVGhUVWxveHlpbmI4a2ZWTUh4Um1nZEExMjRSRjFBZkZscFZraEdLQ2llaWlqNnRIVDhyNmNUeG9ORU9VUVoweW5BM3ZoSG5RQ2RoNVV0eUU1cXUxMHJNSFp1WVNBWFNEaUhEZ3A5LVhZNzhpRFBPRFdHeHdrR0d4MlNxY0ZpV1ZPZlJk?oc=5",
-    "summary": "Bochum feiert zwei Matchwinner und sucht die Balance&nbsp;&nbsp;Kicker",
-    "published": "2026-11-28T17:06:13+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "b770a5e4d4e66ede",
-    "title": "Angst auf dem Heimweg in Bochum: Was Studentin Alisa (21) abends erlebt - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSDNOVUNwTlB3bnZtT29wSGdMaFh6RmlULWxVN0FILWxNSUtmdm5YMURUYnRRRXZkNDZURGFGLXZtMGJlMmh1eGozODluMkRaMHFldkhkc01SQVRzZWRHdDNXMjdzcDhyMUlHQ0N5by1MMGh4ZXY3aVBGeHFIaHVfWTRyT0taSTdOSXB1UE5yQVNieEc5WkdtQkZUbzh4TkszWlBYR3c4Zy1ObHE3OXE1V1NiRlE?oc=5",
-    "summary": "Angst auf dem Heimweg in Bochum: Was Studentin Alisa (21) abends erlebt&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T17:01:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "a5ade9370384b752",
-    "title": "tagesschau24 - Bundeskongress der Jusos in Bochum: Diskussion über SPD-Parteiführung - hier anschauen - ARD Mediathek",
-    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQODJEN18zdDgxOVJ2dm5ENHRDS3VaTzF1cTM2MUtwa0VJcUJfVGt6VVJad1p1RnlXZWNGRWZBYk14SDNGcGJSXzlpTDg2LWk0ZERTdkFDSnNXQXhMdTVpMzkya1J3Ml9qZ2ZEdTRJU3Rxay1MUEpGTlVyLXBTa2Mxak5idThPMkVyME9YV1ZRTl85VS05UVE2UTB3dFdmZElzU1lNRHdUWF81c05MMVg0bjR5RUo0QUdHTElJVnhRRHJ1YmxIOGlDTjV3aWtvOW12VnJUS3NLNEtFYzVoTjRHc2hjemd5VTl6YWVOODdlN3lSMUZoZ0xkZ1EyUWxkOG1RWUhudDNKdWtRdElvVGN3aWpmaVVTZmR4S1BVUkpPekxLT1M5NUpHYUd0NDBTaDR5?oc=5",
-    "summary": "tagesschau24 - Bundeskongress der Jusos in Bochum: Diskussion über SPD-Parteiführung - hier anschauen&nbsp;&nbsp;ARD Mediathek",
-    "published": "2026-11-28T17:00:58+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "bdba04b44b4e81cc",
-    "title": "Juso-Bundeskongress in Bochum: SPD-Nachwuchs schreibt Lars Klingbeil ab – und feiert auch Hubertus Heil nicht - RP Online",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM0JoQmhOd040c044WXN4R3Y4MjdkdUE5M0V4OXZycGx5cExabnRUS0N0dGVRaEREakN3SXFSamtWa1hsbi0yQW9PSzhuUHFTa0FBU1hmaVpBQXdlNDVLZjlETnIzTFhSdEg2RjZUczhfeXg0Y2dvUE1PUG15RzVfTmJBclZoM1d1Y3dRVmhBSjI1WGtwYlJiaFZ6MkpUekJKMDZibmJBckQ1WkpEM0J3ZURBbEk4QmEzYXc?oc=5",
-    "summary": "Juso-Bundeskongress in Bochum: SPD-Nachwuchs schreibt Lars Klingbeil ab – und feiert auch Hubertus Heil nicht&nbsp;&nbsp;RP Online",
-    "published": "2026-11-28T16:41:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "13c383086b4a2a04",
-    "title": "Später Elfmeter bringt den VfL Bochums U23 beim BVB um den Punkt – Butscher sieht Rot - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbTF6akR1RWFObHBEVWM5YU01YjBGRTVFOEp1aElXbVB0NkhPN2Q1aFJ3cWptN0lUSmx1enFkOF85SGN0N25mdXMzRWlKWjEwbjhQbHZwMVUwNzFRdy1oOFoxQUNsN3dDeHZtNE9CdDFmVjh3bTZuNDFuQ05WMDdhNzZfVUZHdGFKUmdDT2dvb0FQX3JHMFRtTXg3YndCSklxSkl4VDdzWEkwZld4R1hCdWtfWW82UFphUEJiNWRHVEdvUG9YV3R5UEZlZHNRdl9WX0RvTEJNalhsZVhGeVJr?oc=5",
-    "summary": "Später Elfmeter bringt den VfL Bochums U23 beim BVB um den Punkt – Butscher sieht Rot&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T16:31:54+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "230f629884bd7021",
-    "title": "Borussia Dortmund II - VfL Bochum 1848 II (U23): Azhil stellt späten Sieg sicher - Regionalliga West - WELT",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNbUVteGdYcjZzRW5PZnVkVmJIczhmdFVMN2JKSEVnM09nYkVEamo2WG9vU2l6WUZ2WnVsRnVGR1ZGYnA2VmhXTUR5U1NTVUx4ZG5PSi1SSUlqazhhSkNwNjE3cWh5b2NYU0gzYmxQTklUS25oelh0VjB0TDRDUkU4TmZfVmtUVUFEM0s2RTgzZTYwOFQwM1hfZnU4OEpSa2hPWFZISEd2ZmhLNWZwanpYdFRMUXNiUm9hVjlVWVUyX1RHSkx0ZlZxZWlsT1R2UGJFQUI3OV8yZU5lZVZ0d3hEbWZQLXI3d3lBMjN1MWRJMU4xOGN6VzJWX0ZFeUJuRzBTYTRiemd5cm5FTlBscmo2dS14TmVLSFJncVFVRnNmSGhqNW8?oc=5",
-    "summary": "Borussia Dortmund II - VfL Bochum 1848 II (U23): Azhil stellt späten Sieg sicher - Regionalliga West&nbsp;&nbsp;WELT",
-    "published": "2026-11-28T15:48:48+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "b351134b09de363b",
-    "title": "tagesschau24 - Bundeskongress der Jusos in Bochum: Diskussion über Parteiführung - hier anschauen - ARD Mediathek",
-    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNQkx4Zjladk1qVzdKVGltN2prS0VzNm9OTUhxbDkyX0tEUlBROEozajdTMkxCU3BLZEhqZlNVem1OeHNSVGlmLVV5UXg4cnVfVm93MDJlR3FackpyVi15NnNqOFNLRlpCZ2RSTkZJM2FjQUxkYkZ1WDhHRW9KcWxBb21RYUMzMEp0eXJlLUZTUWtiNHlRYlBaTzBtQUlzRjJtc19kckRkMm1YcVdFV3dpVGplUHpnTUh2Tzd0LVlZaU1BRUdaRDRhTkJBQUs3MHBUc2EwSGxNWGpoR18tdnlTRUNmNm5xWm9ERGN3aXZMMnZtSFRzRzdnMlF4aXQ2RjlfRi1SX21CYUVNcDNoc3VJYVV1dlhOb1VXS0EtN3lZTVQ0eHI3SF83LVJ3MA?oc=5",
-    "summary": "tagesschau24 - Bundeskongress der Jusos in Bochum: Diskussion über Parteiführung - hier anschauen&nbsp;&nbsp;ARD Mediathek",
-    "published": "2026-11-28T15:26:36+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "f9e9fd662a2fa8ee",
-    "title": "Bundeskongress der Jusos in Bochum: Diskussion über SPD-Parteiführung - tagesschau.de",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHWFFyYnNqbjltT21WUHZQUGg1RWxOZTltMm0wNnF2NjVOSjRuQUtiOXExcTFuZUFSRGhXZ1g2Y0JPYTlSN1JmRU9wOWFLQm1KRHNLVkNKNzNkakY3QVJv?oc=5",
-    "summary": "Bundeskongress der Jusos in Bochum: Diskussion über SPD-Parteiführung&nbsp;&nbsp;tagesschau.de",
-    "published": "2026-11-28T15:23:13+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "98a43f695de8d5e3",
-    "title": "Nicole Kohnert, ARD Berlin, zzt. Bochum, zur Diskussion über die SPD-Führung auf Juso-Bundeskongress - tagesschau.de",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MYllIbGN4SU8wZFZLTFcyOVZfbm5jOFRRRDhYRUNUVkd0X1U1WlN3ZVIzeUl0X3lDUFdTRFNTdllrOFFLR1dGbGQ0Tm4wU05LSGotWlBTTnE5b3ROSG40?oc=5",
-    "summary": "Nicole Kohnert, ARD Berlin, zzt. Bochum, zur Diskussion über die SPD-Führung auf Juso-Bundeskongress&nbsp;&nbsp;tagesschau.de",
-    "published": "2026-11-28T15:19:51+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "daa64d3dc0ed09ff",
-    "title": "Weihnachtsmarkt Bochum 2026: Preise für Glühwein, Bratwurst und Co. - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTV9XSnAwUXhPdHFNdlhLNmpoV216SFM1NUUtWDQ4LWR4VlYyd1ZBRGlpRENpR0xBWW5OYTZsQzNrZGphd0FoajA0Qzl2ajBfWHBsck5Gb0dqWTludWcxWm5qQ0FHaWR0ZlNnVTl1WDQxcWJVRVdvbTdCZHR2UXNiXzRRRlpGQ3lMaTJ5Zzk4cm1DOHRkVmVKTWs3R2hxOXM0a1FraWV4eW1VbzBYdEtUd3FKZkNfWnQxa2tHMFc5WQ?oc=5",
-    "summary": "Weihnachtsmarkt Bochum 2026: Preise für Glühwein, Bratwurst und Co.&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T15:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "44b28b2f04f41e51",
-    "title": "VfL bestätigt Ausfall: Mets erleidet Gesichtsfraktur - Kicker",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ0hfTWFpX3p2Vlo1eUI5NnhmclR1dDY2bzF0M0huWnBmeDZ1M2pSTEZBd0l4X25wdU9SNzNid2pwZkJwdGQxdWtGY3o2bVV1ZTNKb0NrdldHVWZDZDdWa3RmaDdzOEl1SVg3X0p1NmVPclBsNlNRNTN2aDU3OXdpQnJNQkhOMTR5ai1vaWR4eFY5c2l3?oc=5",
-    "summary": "VfL bestätigt Ausfall: Mets erleidet Gesichtsfraktur&nbsp;&nbsp;Kicker",
-    "published": "2026-11-28T14:33:05+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "6c9e19ca1ef76465",
-    "title": "VfL Bochum: Note eins für zwei Profis – aber einer kassiert die Fünf - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNend1MTZUcExucUM0bHcyVkF2bUprZllXdnV3VXlXSkQ4bEYtSkRKZ3ZXSlFsSjM4Zm5ZN1QwM05YdjI3U2ZmR2d1RFV4eTg1UUVpSU9Lc3VnY1NoYWU2dGFfQTlmc21uTDlDTDIwMlZiaGZIdzJQWW45NENHaVJWc2FXdXh3bjBZVEhHQ0tqX3d2UFJqRXdUZ1NkdHNDc25LNEtrc0lvTlByOHR6czVtQVJmYnFDTjFENDZ0aFpJUUFCYzA?oc=5",
-    "summary": "VfL Bochum: Note eins für zwei Profis – aber einer kassiert die Fünf&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T14:24:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "9e379b347eed6e27",
-    "title": "Nach Kollision: Straßenbahn springt in deutscher Großstadt aus den Gleisen - T-Online",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXQ1Ri1JSEJVaFhObXpBVHVGS2pyTy1HcXY5Q3RjaU5iRU9SN1ZwcFNxQTJoOUdVVkJzb1p2VjI2MW1NTWhCVVoxMkhRTUktWW8tY25yUms2V2xPV0FnYkJ1QUF6bmh0ZjB1LVNTMkZwYW12QWJlRXlOLXI0Rml3SEJpWU5uaVQ2MWotYlZIelpycXg0SkhQTFNMY3ZmeXpsWHM1allRbnh0X0NHU0h5cWVjVGxGaTNhNVpuYUdwejNraThsYzJr?oc=5",
-    "summary": "Nach Kollision: Straßenbahn springt in deutscher Großstadt aus den Gleisen&nbsp;&nbsp;T-Online",
-    "published": "2026-11-28T13:39:35+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "a31cec7100dae39d",
-    "title": "Bundeskongress in Bochum: Jusos wollen SPD-Chefin ohne Regierungsamt - RP Online",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa09DbE5mUTVsY2NJSGZmUng0dF9VNmdzRWhqbkxDUXUxUDR2WUFreWJya3BpZ3ExWW1yY3FUUzRKN1ROemVwTFF1T2ZIVFFLY1ppdC01SEphaDV5dk1yeFhHdU9SVGYxUWtUVi1aZktOVGJyT1Nwd3JCa1pWUGhEdUNhVTZxck1rblRJMDJFZkg4SHJnb3A1ZEpCV2k5S3I4dWtwcHpjZw?oc=5",
-    "summary": "Bundeskongress in Bochum: Jusos wollen SPD-Chefin ohne Regierungsamt&nbsp;&nbsp;RP Online",
-    "published": "2026-11-28T13:34:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "bdc0cb8fc9db212c",
-    "title": "Juso-Bundeskongress: Hubertus Heil straft SPD-Parteispitze ab - Frankfurter Rundschau",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3hwLWlIOUlSa2J6VEh2SmNDNF9yTFpVS3R6YnF5bVN1WS1HSUdCd0xKS1hvbXVBY2ZpYzVvbHYwR0c3cktlY2tta0I4ZGNUaWxwdEpyeml0czdXSEU0LW1FWkJwSl9FTnJJLV8yQ0lpQTIyQXEwYmdtNkJacEI4WkNGbWFIT29YZnQwLUswd0lUa2plSldoTA?oc=5",
-    "summary": "Juso-Bundeskongress: Hubertus Heil straft SPD-Parteispitze ab&nbsp;&nbsp;Frankfurter Rundschau",
-    "published": "2026-11-28T13:22:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "1e481199f3dc5c8a",
-    "title": "\"Man muss auch mal schlecht spielen und trotzdem gewinnen\" - RevierSport online",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRVJZWGtmUk9VeUpDSzdMdHpPLXJCNmd3c3h4cU0xZU1ZY3AtRVpvRDVMaVlIakZpM18yZTV1dkRiRnRTcjYwN0dZMHlqOTNhMjRCaUhrQm4tZEhOQU5STFlTWGlhRHd5RWUwOGRUd05HdTJ6NXU0VXBzYW5Bc2otUW5qbnpFMXVlclNPeV9vQlFoYzljSGJhTWdqckhCbFQ0TnVKdFBRSm1obHdUamZJNmtmOHRuNmt3SmVabGVB?oc=5",
-    "summary": "\"Man muss auch mal schlecht spielen und trotzdem gewinnen\"&nbsp;&nbsp;RevierSport online",
-    "published": "2026-11-28T12:58:50+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "7fa9ca37ecc81ba1",
-    "title": "SPD-Nachwuchs tagt in Bochum: Jusos konfrontieren Klingbeil und fordern Umverteilung - n-tv.de",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOUt6VVB2TW14bndCdEFCQ29WV1kyN0VGSDhyMzEwb015ZEZUNGRmamFDMDVxQWtlS1pvMUV5TnpadjZLaEJnSDRtbzJZRmc5VVBMWDJMRWJsdGt1eEdSWVIxXzhhMWxSelNQeHNDR0JsUnpmeEYzOEhJSUJrOHVieldNQjc4RjVwUGVhSEFsM2dZdXlQXzFPMUZlcU00RVE?oc=5",
-    "summary": "SPD-Nachwuchs tagt in Bochum: Jusos konfrontieren Klingbeil und fordern Umverteilung&nbsp;&nbsp;n-tv.de",
-    "published": "2026-11-28T12:44:11+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "3a0ef0afe3544fe6",
-    "title": "Darmstadt 98 hadert mit Pleite in Bochum: \"Es ist scheiße\" - hessenschau.de",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV3cwTmNYQUFpWkplT1VBNU9qSTR5S2ZKelVjLVIxcExybDByeTlNTTYxRzdNZWxtSldkeTBBNDM5anh3cnRoWkE1Yy1wbFdzT0NQZHczaUhWUzAwOTVqZVhsTDdDeUVmZmd0NzN3X2lrMjlLSVI3MGNOcHd5d1ZLOXR3eGFSUXZKMmI2cG1XX3F4djJPTkZkZTJZZkFTU0NLN1RodnQ3Mkk0N2NHMDhLeUFIeEY3UWlOa3JYaUJpbW41MjVVdTlvd1dqRnZmRnJFblZtYlN3VGstQQ?oc=5",
-    "summary": "Darmstadt 98 hadert mit Pleite in Bochum: \"Es ist scheiße\"&nbsp;&nbsp;hessenschau.de",
-    "published": "2026-11-28T12:10:32+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "c7b71763b0b4b08f",
-    "title": "BVB-U23 feiert dramatischen Derby-Sieg: Selbst Rios zweifelt am entscheidenden Elfmeter - Ruhr Nachrichten",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWlZcU04alY1Sk8wNW83bDdXZnRBbTNhanVuRWVFTWFTblRUd0pNVXNVd2Q1RDRzSUlicE0tci1EM3F4LU9PRGhFOGVNT0g2bVQzU0lSN2R2N0cxOVlnMWg4eGFXTGtiZURUZG55NXlEbWRfRm13YXpkYzhhM0RXSlRnQlZ2dWc0bFdCT1VQTlVQRkVYNnI0eFZVZ1NUdnBtQjl5VUxqNjlHb1NYNi15akN1cWpzT0JGeGlYVA?oc=5",
-    "summary": "BVB-U23 feiert dramatischen Derby-Sieg: Selbst Rios zweifelt am entscheidenden Elfmeter&nbsp;&nbsp;Ruhr Nachrichten",
-    "published": "2026-11-28T12:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "fc273f6944ccaad0",
-    "title": "Bittere Nachricht für den VfL Bochum: Mets fehlt im Pokal-Hit – die Hintergründe - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTU9ucmozdmx1NGZCSWRMNExBRzN5NWkzaGNvOHBVand6bTVERjFCRXB2eV9yNzFFNGFOY0ktT2dseVZubmNwem1VdmdCVVA0d05HUU5PTmRFS1FDMmNfZDZxVWpRRkpuRTVWc2J2dHNleTVQcXMxc2NPWmZkRkhKYk5hQVozdkxBSkRMNFZkR3R1YmpYS3lDMTFjcExvRjU3bWx6VU1kcERMUmJxYlo1WFhuRmlPNGloWHE5YTNEUS1NTjFsRGVDY0gyWTU2N2lE?oc=5",
-    "summary": "Bittere Nachricht für den VfL Bochum: Mets fehlt im Pokal-Hit – die Hintergründe&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T11:48:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "59c07d55494223f5",
-    "title": "POL-BO: Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen - Presseportal",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VLTlaOEFHOGpxeFRmMUp6YUpzYkhwWEVBQTBkY2xCeWpqYVotUUJkQWRod0syWEhObTA3eXpldU01MnBKX2g2YXNQSTY3QmVseVI3bFVjU1d5cEZaZmJJQVVZRm0?oc=5",
-    "summary": "POL-BO: Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen&nbsp;&nbsp;Presseportal",
-    "published": "2026-11-28T11:37:07+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "2d20ae02bdb6c636",
-    "title": "Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen - Radio Bochum",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONzNCUGxjQW1ScmQyeEpGTjhGdXRGellNaDhTdTJnamo2MEd6OFpVSG92T2hMdmxlVlA4VzBkci13NjJEeDZBVnpXQTRRNnFNem40ZzhKaklrcVJZc21DOFJMaGdKdTlSY2JsVGg2OGpJTDFXajU3RC1pRjVYYnVzNmktVWtWcWR4MWYtQjB4UQ?oc=5",
-    "summary": "Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen&nbsp;&nbsp;Radio Bochum",
-    "published": "2026-11-28T11:37:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "e8e397c90508e6ae",
-    "title": "Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen - Radio Herne",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYUVibHFnTDBVTzBwVTRyTThLanF4OXZ5SnFTaWRWZk9OZEYxUlVDUVNqM2c5WWo1Y3UyVFRmRGZRbEFnSEwwNWZ1R1pPU3IyS0hsdFdjcFZvM0VydC1GakNaeGxlQUtxM2NKNnZocDhNcGFQX0ZNSWRvTkRzTHE5N2J6WE9ZVXhxWW5QeFdB?oc=5",
-    "summary": "Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen&nbsp;&nbsp;Radio Herne",
-    "published": "2026-11-28T11:37:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "6b0c5dd577662eaf",
-    "title": "Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen - Radio Herne",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnR4aHNKWWFtbGJaZ2h4STFuNmhoQWNSN0p1N25fNXRMVUhkN2hxdnM4aUVyaVhLNFFXRjhMRjVQM0hobHhqcnBlSGFQQjVyOU5jSEZLZG5WelU2dnczcDNWVWx6VFAza1BqaHZ2ejIwOXI4QnVYZTE2T21vYi1pYkdzb2w5STEwSHNCOUM2M3JaZ214alB4Tkp3aFhGbEZ3dTQ1OXZB?oc=5",
-    "summary": "Polizei bittet um Hinweise nach Einbruch in Bochum-Dahlhausen&nbsp;&nbsp;Radio Herne",
-    "published": "2026-11-28T11:37:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "36f1baa001509f4d",
-    "title": "Lilien-Shots – unsere Bilder vom Spiel in Bochum - Lilienblog",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQclNJUDhmN1VweUhaN0dYUEJxMTJ4ODB1ZFk3LWpxc3hmMUZ0cEg0TFFoaElIWGFWSVpxOGtXaWVqRzZJbGtNc2Y2X1I0OHJNUWhTSVZDVm9JeEctLW0wcjVyNGxfcTlRdkRNemg5azRLY0RQWUY1Q2E4UkNsSEVyNXEzb252TnNQaW5zddIBkgFBVV95cUxQYXR6a0lJWURPT21FdDV0c1R4c0pKRHpfSDg4Zi1VS1R0OFJsWS1DQVdsd0NoN2JTWmlLMG9qNXg3OUl4bW05aFFzWmdHLWF1YlkzdFI4bEVRaHRCM3lXb0RDTThTZTU3RUk2VjJXRi1YZDR3Nm83dlVSOWV0ZGcxcTN1QUdEQ2dZNk9JU0c2YjRsUQ?oc=5",
-    "summary": "Lilien-Shots – unsere Bilder vom Spiel in Bochum&nbsp;&nbsp;Lilienblog",
-    "published": "2026-11-28T11:31:50+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "f2ea91735fe6ba77",
-    "title": "Bochum | Jusos fordern Trennung von Regierungsamt und Parteivorsitz - Radio Hochstift",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTnJfT2FHLVR6cjk2b1N0ZU1ITFI4aVNPX0JkOUNsYW9XalJBTWRaNUJ2Ny02alV6TFNMcExDd1NobGd5WGVvajE0Y1VXYUVWNnBOTWMwbEYwNEltNFE4S3p5eFVSbTZ6a2pjWGU3ZnowSHNhSWNiQlZXS3FsN0IwWG9CNEpVSGVFV1pFM3RDM2pub01hbFVDZ1FacUlFdnBWdDlLUXpBNWNOVkRLM3BnR1BFMlZXMW55bEFjSndGZnFoc211bEhYbw?oc=5",
-    "summary": "Bochum | Jusos fordern Trennung von Regierungsamt und Parteivorsitz&nbsp;&nbsp;Radio Hochstift",
-    "published": "2026-11-28T11:09:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "ad96caa44df477ef",
-    "title": "Nachfolger im Bochumer Strätlingshof: Wie schmeckt’s und wie läuft’s bei Purino? - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZ1o1YnQ1V0RiLWFydjBWTnRkZWN3RmtTR203UDhiNzhTY201cHZvY244cjAyYnBLaDNSR09xcHVuNkQ3R2lvRDdpd1IycWV6MlBDcmZ5R2lVNTFWdldoN2owZXZBZ1JXMjFUZUt2ZU9DUmtIbjcxOUQteEFZU2hZY2ZzczZvSXpHWXFXdXlRbGg5ekpjUGtXbWtfNjBGTmNMN0IyZTZ6Qm5YV0N2emQ5YW1NR003dU5NTnhnZC1uaUMtYUFOSVpWdGlCcExRaFM2U3VTb0pFR3BZZWFYV1M4?oc=5",
-    "summary": "Nachfolger im Bochumer Strätlingshof: Wie schmeckt’s und wie läuft’s bei Purino?&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T11:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "da0e57c0f674bc8a",
-    "title": "Kollisionen mit Straßenbahnen: Mehrere Verletzte in Bochum und Magdeburg - Die Glocke",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWo5NnNrYmpkcGFUYWpoUDMxM0NHaDlGbWEtZ2VOSDdzUzNDcVdOZjE2T2NPRmdpdkxpTFpSMkV4UUJSMUZnczRRTzNiQmowUmI3Z2FaWVdPRkZNT3ZZb0pCdnhvbDhGNG1ZQlhuQnNrR1ktTFZ4clpWR2pvWENhdEVMdXd4OUY5ZXlsSVZQSW5SRFcwQzMzWnNjTnhYT2JhSTVZOUw5b0RhTkpPbjA4RldGcl81cUJfYk9WakpkUW52OTJuS1N3?oc=5",
-    "summary": "Kollisionen mit Straßenbahnen: Mehrere Verletzte in Bochum und Magdeburg&nbsp;&nbsp;Die Glocke",
-    "published": "2026-11-28T10:40:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "724602ac7d46f55c",
-    "title": "Nordrhein-Westfalen: Unfall in Bochum: Straßenbahn kracht mit Auto zusammen und entgleist - tagesschau.de",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYmVKZnNKQldqWVRtV0ZUZEZIUG9TT2l1N2lBQ0RGNUl3MjNCbGF4ZGdrNkdYQmRVYXUycEtCek5JYnlxekJMUnVKSkVmVUhNODY3dldMSU9GVXFOQXp1MTItUnVGb2VpaUVhRXFsMTJLbFUwTUF6a2p2Y3RUY1BadzVzeW01VHVnbzBFU0xsdnpsLWVEQ3c4R2xGdW9lNE1ramU3cm8xQXo2RDlveUV5LWlwNVF0VTBtajMtQV85cWJtWmtxREwtUGdJZw?oc=5",
-    "summary": "Nordrhein-Westfalen: Unfall in Bochum: Straßenbahn kracht mit Auto zusammen und entgleist&nbsp;&nbsp;tagesschau.de",
-    "published": "2026-11-28T10:08:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "12544441f0b78f34",
-    "title": "Nach Kollision: Straßenbahn in Bochum entgleist – Mehrere Verletzte - RP Online",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON3hkdHRVdTB6eUZDeVMtSjlqQTN0cEhQcy1lUVZ3VWo4QzJlMkRmZ0ZwT1dFMlRSTFVqNzR1VnNHN2NzRDV6cDgyMi1fdmJ5UDBIOWQwck9Gb0kwaG9vS1NpRFNtY2xOU0paTTVjOFBSbTZkWF92b1lVLWt0VXNabG1oNmhnN2wyakUwWVlaYXlVZWxkeC1UTWItcw?oc=5",
-    "summary": "Nach Kollision: Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;RP Online",
-    "published": "2026-11-28T10:05:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T22:00:54.399998+00:00"
-  },
-  {
-    "id": "4876d9040d4acbd1",
-    "title": "Straßenbahn in Bochum entgleist – Mehrere Verletzte - Neue Westfälische",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGUtZDk2cldST0xMX3ZyLVZhMExoalVqR1VLWUNqaFZZZ1Y0Um1qLUh1aEh4elNXTDMxZmdENlBBR1JEdEE0NVNKRjNnMlViV1o0X3RHWHhKMkIwM3JrRmhQU3dXTkdqMDNvcVM1OVVOZFBILVlHN1ZQenFQbkdDb2otZ0pqWEhFR0lCdkQzc1VXM3BCMUFCcElkeHR1cm8?oc=5",
-    "summary": "Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;Neue Westfälische",
-    "published": "2026-11-28T09:54:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "e8534af55f1c55d7",
-    "title": "Nordrhein-Westfalen: Straßenbahn in Bochum entgleist – Mehrere Verletzte - n-tv.de",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYTR2SFVNZktMQjVyV1VzYWRYU3BhWmtLMG9Oel95cHdaWDVxV25mOHVqMnh1S25vRlRNdlppaks1b3Y4TTJwMEllYUpGeHpndHBOQi1meHU2RGJJeWhqaGhOMWlHZ2VjZjBvZF9sV0VfOU82U3BKMGxDR3lWWW9fNlhHRXJMT2c5MHhrVXdVUi04RnoyRkstYlF2WDNadGJHSFp3T2pTQ3J4OXV2NzN4NG5XWW9nVXRo?oc=5",
-    "summary": "Nordrhein-Westfalen: Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;n-tv.de",
-    "published": "2026-11-28T09:53:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "48166cab4cb7f293",
-    "title": "Unfälle - Straßenbahn in Bochum entgleist – Mehrere Verletzte - Panorama - SZ.de - SZ.de",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOE1FRWI2akxLaHl0OFJiYmlrSlRGY1A0eTRYZFJ2M0FWRDRFUmxvY3VPeHYtRVRnZU83eHh1dGdQY1p4ZE54UVI1R1g5Z0dEcVRLWXkwSS1wb0V0azFGTUc3TE9haDZ1MjY2ZUMxeENvOUVieUFhZEYwMlpNbER2aUliVDhqY1ZRZ2U2M3hveU5FN3V3LXQ3a0VaamRDVlhSc3V0ZUlhUGRzMngtNE9Iem9PeHR6cVpnUGRqaXBtU3lHdjlyMUQzTU1kb2d1Q1FMNVk4UXVpSnJzZ1RLUGc?oc=5",
-    "summary": "Unfälle - Straßenbahn in Bochum entgleist – Mehrere Verletzte - Panorama - SZ.de&nbsp;&nbsp;SZ.de",
-    "published": "2026-11-28T09:52:48+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "7196b09895dae4ef",
-    "title": "Unfälle: Straßenbahn in Bochum entgleist – Mehrere Verletzte - DIE ZEIT",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcURySTRsYlJreXVtbGFUWHFQX2VkR0YwdEdiN09JclNCa0hhSGhWVVRCeDVVbll4dzRZNWlPTlY4RHdvTHlBaDR4TGgzZk9mQ0lJaVFkTHhieUJfeUlrVGw1S0I4LWl3aHJhUFdRVWZKYnJ6YzBITG93SHRVc2N4eE5Jb2xvdGpROUpwVzFB?oc=5",
-    "summary": "Unfälle: Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;DIE ZEIT",
-    "published": "2026-11-28T09:52:48+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "9df71d778db32353",
-    "title": "Straßenbahn in Bochum entgleist – Mehrere Verletzte - Mindener Tageblatt",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFl4VHZpajNjZ2NmRXlRc2MtanlVamF3SkNPVWUtVGJvOEh4RVVSbXMwWnRLT2lmaHFPZzRERkFpZDJQd1JCUS1idGJ2XzBLcEFDVURhTFdEaUxDTU9HUFowQ3dpUXRGUHE1d1RKRmRVeXJmRTRRVGFoOGk1ZTZtQzFBaXVNeGFVamlINFA3TTFkYko0aXNiX25iS1FIUQ?oc=5",
-    "summary": "Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;Mindener Tageblatt",
-    "published": "2026-11-28T09:52:48+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-29T13:57:07.590602+00:00"
-  },
-  {
-    "id": "7b23c5614457f867",
-    "title": "Straßenbahn in Bochum entgleist - Mehrere Verletzte - Westdeutsche Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjVfUEFrazBjcHYtblZjZWJfNFVGeWlGY2dpVXFNX2lhNDFicjBSMDV6d1l3a0RPZTk5QU9BcnBzSnF1aUZSSm8tak1ITzU3Mkhma0tSbXlTdjNKNWoybktPQmIyZkt5cXQwRnlwdmRzMmRITTh3SlM5bldLTnFQSGIwcFdBS0tkVU9mbS1xQQ?oc=5",
-    "summary": "Straßenbahn in Bochum entgleist - Mehrere Verletzte&nbsp;&nbsp;Westdeutsche Zeitung",
-    "published": "2026-11-28T09:52:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "9c4d1a9aa737de8d",
-    "title": "Straßenbahn in Bochum entgleist – Mehrere Verletzte - Aachener Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQazFYSmYzUXNaME80eHY1YjlzcnYxM0oyaFB4aks1R1lwOWlXWERFbTJSMzdJNmJqZGdsT1Q4bDhMczF6QzE2eUR1WDVod2Q2N0tLV0hobjByU3lnR09pQ2w3N2RjQmZXdE5sdmJwaWtaeHZYdU44SnR5NHhQdy1wWS1naXRNY2NmVHAxVFBoVTdwZVZpbmMzVEstQTQ2TUlpTzY5YmNQWG92QUxP?oc=5",
-    "summary": "Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;Aachener Zeitung",
-    "published": "2026-11-28T09:51:10+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "6003aded55e4cdc4",
-    "title": "Autounfall mit einer Straßenbahn in Bochum - WDR",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3NtQTFqXzJ4ZnpxaXVVLUpHUHZDWUtHUXk1ZHQxeVppbUFKQVhfRExMbVd6bWp3QU1CaXN0M00xVTR0LXFXTW9IdVk2UndrRnpEeDcyZXZyNm1md1FvVWl3NEJUT215dExGUDc1WEhfYTBrVU43bndhaXZtRXRaNU91QTRJNmc3b24td1d3bV9KYmlUZ2fSAZQBQVVfeXFMUDVkWmp6YnlXemFPNk5aUWoxV1Q4cTBlUENrZUdMV2R0TnhYTXY5SWpiOHFBcG5qZldGMlRGYVVyUGtrN3ZZbDBrT0diY3hoNG9zVW1xODNBZDU1czVHZTJVOW1PUEwtckxGcm1rQm5COGlaSGRYUWxDQzN2bDJHdFAxT05oQmVOYUZiLW85aUhWVUF4bA?oc=5",
-    "summary": "Autounfall mit einer Straßenbahn in Bochum&nbsp;&nbsp;WDR",
-    "published": "2026-11-28T09:42:17+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "d961aaef44d2ed34",
-    "title": "Weihnachtsmarkt Bochum 2026 Öffnungszeiten, Eisstockbahn, fliegender Weihnachtsmann & mehr - Ruhr Nachrichten",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRkFGSGVRMjlxdDZXb2FlV3pXTFVwb3duTS16Z3VkWEgxSU84ckhYLURCY1oyZEp6VlVHcWIwZmNydVlhUlF6Sm1VRGFWOEFzZnNOMkhhcVBLWkR0S2haMzBhMzBvelF2Ql93YlljSmw3a2gwNGpPUk9YNXI2WHBqNWZyOEpRd2lhRmYxV1J0MHRXUnJYOWNQLUhGQWdTYUEyaWEyS25VMzVqMWVCTm5xbjBISEMtOUt2M1oxekZLcVViTVZaT19DV00yVnVNTEMtQmZaYld5U0ZaS24y?oc=5",
-    "summary": "Weihnachtsmarkt Bochum 2026 Öffnungszeiten, Eisstockbahn, fliegender Weihnachtsmann & mehr&nbsp;&nbsp;Ruhr Nachrichten",
-    "published": "2026-11-28T09:00:00+00:00",
-    "source": "Google News: Bochum Innenstadt",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "3c798e5d997ffb82",
-    "title": "\"Mut statt Mitte\": Bundeskongress der Jusos in Bochum - ZDFheute",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNW5Fal9YbldyVEljWUVqWVlGS0FESTlpNS10MDM3enJqZ1hOajhQNGdMaGgwUXpJek5tQVoyRTJRYWpZYjVjY3Z2SGRzbGZjc2hGejZTTHJreEJZSHdBXzVEcWNZQjYtYUJONG51bGRXaGFHeTFBcUhCM2RZb1QtZ1JJdWI1ajExZVUxeE1Xbk93UQ?oc=5",
-    "summary": "\"Mut statt Mitte\": Bundeskongress der Jusos in Bochum&nbsp;&nbsp;ZDFheute",
-    "published": "2026-11-28T08:58:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "376ccfffc56c2a19",
-    "title": "Straßenbahn entgleist nach Kollision mit Pkw - Radio Bochum",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUEpwWmlEMVJ2cms1bGRyeWNLM3V2ajhyZmlzdlpRUEFWNUZMaE9MVG1xdWFTQjFVakxoSjJFX2o1NEoyRVI2ejhBQlBkZ013VG5fR2pXU05rZGdRa3Zzd1E4RXV0SFhEc1ZaV0hGQ21hakh5MWdfc3Qtdk5FVWdKZDlYVllrYnl5NkxXeDhwQ1lMdw?oc=5",
-    "summary": "Straßenbahn entgleist nach Kollision mit Pkw&nbsp;&nbsp;Radio Bochum",
-    "published": "2026-11-28T08:38:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "8a55a4ba3257878b",
-    "title": "Straßenbahn in Bochum entgleist – Mehrere Verletzte - WELT",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVFI5ZmxoNVJ1dlhVWWxtRDBPd3NMQkI1dU83OExTeFZhS0NMdTBKX0RGVkNMeENVZi1MYk9jRWdoaW0yY2kydlI0anpYOTZ5YXA4TDd4dHdXUUlYRHd1Q1hHUThoZ0gyODlFVG9EdHFEbTJhOUM2QzRKSnE2NllHQTZmckJLbGxseno4NU50Z05kLWo2bExxOThsZDdOLTQ5NVVWSEp2V0dEdlcxUzdWLTlfLUZXY2F3X2FIOGVadw?oc=5",
-    "summary": "Straßenbahn in Bochum entgleist – Mehrere Verletzte&nbsp;&nbsp;WELT",
-    "published": "2026-11-28T08:18:13+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "669a1b8fe40faaf4",
-    "title": "„Es geht um Balance“: Rösler erklärt Bankplatz für Taz und Patino – Lob für Horn - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSWRRa1ZBSWNKbk1DLTFubUxZTm1Pc3BJTDJzWHF0Vy1xelY4Smg3clBwLTlrcmRjSlhGblliYzZKX1VWcG1nSjl3US1sWXJKT3huX0hOLUF4dHh2dk1RQUJNTl9GaVV5ODBCOUZtRm04MFVlRWVzdVpJSWtnamxCUzlRQ0xJQ09ON0ZHOWxRdmhiY3hobUVwYnRsMTRpRkozampXNWJBY1F4QmN0LVh5TzBWdDlVc2JJajhwb2VfTk55MFplb1dZU01Sd1dBSGx3aGJv?oc=5",
-    "summary": "„Es geht um Balance“: Rösler erklärt Bankplatz für Taz und Patino – Lob für Horn&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T08:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "ba6921f93943f941",
-    "title": "Straßenbahn in Bochum entgleist nach Kollision mit Auto – mehrere Verletzte - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQi1CQWNYb1g4YjhueUhrNnU3TzdJN1VuUzdQWGhvbHhtT1lzUnVIWUp6Q08zSDctaUdEYWJzVHlGdXI3QlJ0ME5jbUxCM1IxLXhqMlFtNnhQR0lJOExfSkpjUUh1eUdfUXNnRnNSaWNvVDF1WUNvdXhpTTI4LUFjQktwUjlpLVo0VENoV01SUnpwSFdOM3JueHJDS3I4RE1aM3dXZHMybURYZGFkMFpCQmhSMzhzZFNRQ2k3TnN5X2UxYWFKRGUwZA?oc=5",
-    "summary": "Straßenbahn in Bochum entgleist nach Kollision mit Auto – mehrere Verletzte&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T07:44:08+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "705e07e0e886186e",
-    "title": "Bäckerei-Branche in der Krise, aber bei Schmidtmeier stehen die Kunden Schlange - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NLVWVGeGZma1ZqdXJyeWFpbGswS2IxNXJ6UXNiak56dVpLTVZwR0VJRjVnU2ttbGlxRWw5Mmp4UWhUNXNwSnJDS1d6aktHZk5FckRCSl9RZW9UckpNUTFrY0hUUks5aVBuU0Jzdl9xQVVrRHJ0M2E0VHdNWElyb0NjWkVvZXdUSWZVcDFrN2lBdWZ6VTVpQnJ5cFZfQWYtRWZuNzhBVTNMQXZuVG1tdEY3T0QxazZBaU0zZmQ4ZFVvUDVjNTMyZGpnQW1BYVk?oc=5",
-    "summary": "Bäckerei-Branche in der Krise, aber bei Schmidtmeier stehen die Kunden Schlange&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T07:01:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "9da47b4cb7c31e4a",
-    "title": "Haltestellenänderungen in Bochum - Radio Bochum",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFdrNTVFU2lFM3hia1c2S3ZOQzBMNS1kMEtWNnRibkJpVVM3WjZoX2lYVmZ5LVoyNGhhT0liZEJpZFdHZVRQZmdadnlzSlg4NWlMOElNdV96MXFJTUZfdFdNQnFlT1ZnUGExX0s0V0Q2UXZleGdnTlJ5YUpsUnBxcjhB?oc=5",
-    "summary": "Haltestellenänderungen in Bochum&nbsp;&nbsp;Radio Bochum",
-    "published": "2026-11-28T06:51:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "6828a34aebdbd2f5",
-    "title": "Wichtige Verbindungsstraße zur A40 in Bochum: Ab Dienstag gilt nur noch Tempo 50 - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWEdYTFF4ZHd5OEdhS0QyZkZFSHpReU5oajg1ZUZ6eHFCaFdQSzFSVWc1cUtzT3NtT3hOWjhEUEpkREY2ei1BSUVFb1hvaGw5WjdST0ZSSVhlcC15NzZrUko4S0N2dzRoZkcwNk1aSEZhRW5mOHRVc3g1OGxMcVlrVkowVTdvYVhRcERQM1A5UEFPbkZvOVMycXU1OUpWXzM0RlFPYi05aTBsOVFFYkllb2VvaDNRUEtCUy0yQXpuSVc0T0ZGVWo3VUR5Y1c4WGo3dnc?oc=5",
-    "summary": "Wichtige Verbindungsstraße zur A40 in Bochum: Ab Dienstag gilt nur noch Tempo 50&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-28T06:00:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "e077795ac30dd964",
-    "title": "Unfall in Bochum: 82-Jährige von E-Scooter angefahren und schwer verletzt - RP Online",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFR3bUJDbzBtU2VVbXlBVGczV3JOY18zMHJsSG1RLU1PbEo2a3pjODBpYjRNOFBDS0dNbjU3MjNhZXg1WlB5blExcVBEMktxNUdDdDZvbEZlRWQ1TkJvV3NqdjNCRmI4NDNLNll1OGJSUTg4WUk1YkhXNjhkcmtuckNaZWF4WHZZelZxWEpTN1dfcU1GTGtaYzg0ejdNdURuNXNQbU8zekRXaUVJNVFDdA?oc=5",
-    "summary": "Unfall in Bochum: 82-Jährige von E-Scooter angefahren und schwer verletzt&nbsp;&nbsp;RP Online",
-    "published": "2026-11-28T05:09:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "91e9bffcfd1cb101",
-    "title": "Wieder Hofmann: Bochum schlägt dank Torjäger Darmstadt - Aachener Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTEFnS2tPRlZhOXAyLU1Ma0NUamtwbDRXMHpNbW1sWFd5aEV6NXlIVXA1aXJrUGlaTzhPX2RaVm9JWFlfYnJhLTlHRjFyVGF0bFlJSGNMYVlVYmZzTHhrNmxac1pyekNtME96RjdYUnlIMi10ekRKR1lYMjE0aGd1QmJTTzZzUm5JdkphNVlBejVkUE1Jd2sxS1ZwM0JBNzhrZTFWZHJPb1d2ZUpFUjh0VElSYw?oc=5",
-    "summary": "Wieder Hofmann: Bochum schlägt dank Torjäger Darmstadt&nbsp;&nbsp;Aachener Zeitung",
-    "published": "2026-11-28T01:47:28+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "6d41773a4f478913",
-    "title": "Unfälle: Straßenbahn in Bochum entgleist - Sieben Verletzte - STERN.de",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdTNWN1N3SHJmZFNjV2JjS3VqVDJtcWJlRmRNcHpTV2ZsV1lfa0t6V3JlMjQ0ZFB3SEJnQnc2VmFod2ktTHJMMkdZMExaTG5xWERwcE1rZlRfOE5wWEpDZUNRanRyd1ZObDh2OHJVaFJSbXNCSEJsdDljMDdvU1Fjd21sUGM1WHNQYjBYMXl0UWlTblhSTmpsTjFKUUJ6dUxqWTEybmpjd1hUM1lOU0VKLVBkN0xwT2Vzcm03Y2dLUVAzQXFXeG1SdkVOakdQdGZ2Z3lyNw?oc=5",
-    "summary": "Unfälle: Straßenbahn in Bochum entgleist - Sieben Verletzte&nbsp;&nbsp;STERN.de",
-    "published": "2026-11-28T00:51:10+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "55b03d3c5254c42e",
-    "title": "Die komplette Darmstadt-PK nach dem Spiel in Bochum - hessenschau.de",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjBOU0JXZDZnR3QzWGpweWMzRmRrLXdvSThEOTN0VmFQLTV0WHBTdGVvdTdXMlhWUnI2QnVUcnd3WnhaV0pJdEVrcTFERmtXakN5d2pkaUhONVNYZWpyaWd0a1M3S1k3RW1GdF8tNHMyOEdKd0NvNThJNHlKblFoQ21YZUI2Y0kyYVRoYnpUZFZ3MVh2Nk1UXzNqTlVOelZrSGloTFpDakg0eGtwcUJPdFJiUQ?oc=5",
-    "summary": "Die komplette Darmstadt-PK nach dem Spiel in Bochum&nbsp;&nbsp;hessenschau.de",
-    "published": "2026-11-27T23:55:39+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-28T13:52:14.787589+00:00"
-  },
-  {
-    "id": "5da9bdee9e8d8632",
-    "title": "Fußball 2. Bundesliga: Bochum gegen Darmstadt - Aufstellung - 13. Spieltag - 2026/2027 - sportschau.de",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQREdmVUNySE9mcW9na3h0cWl5eWlzYWdydC1Pb3pzY2hhczRTdHJ4S2IzeUpscmZEMUhBSkFFOFZ6UlU0c1dkaXdFb3BLSV96VjlHV3BCeklQVTdOTmR5eHlkal95WGY4NkxfUjVsLS1sRS1JZUlDQ1g4RnpjZm5rXzZhbUZlbHd0MHIxeTBSYTZVQU5kNDVzTDlZTzhjc0tfMmpwNkJIdTh1dzN5c0lCdURaNjItOGJvejdNdnNiQWhVOXpIa3pUSTA5TjVjQkp6UHBWWlh3?oc=5",
-    "summary": "Fußball 2. Bundesliga: Bochum gegen Darmstadt - Aufstellung - 13. Spieltag - 2026/2027&nbsp;&nbsp;sportschau.de",
-    "published": "2026-11-27T21:31:42+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-30T16:33:46.860948+00:00"
-  },
-  {
-    "id": "0d0b0d8479714668",
-    "title": "Hofmann trifft erneut – Lilien verlieren auch in Bochum - Lilienblog",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fT0F4dXE5SUtESFFyWG40VWdoM2hZWlozR0diZHZwS2V2UE9JNC1GLXlPQk5hZE0zNGRhcTNraVAtQVA3MnVhdkV6eEFWRVpKdGJnRlliUDVhVlQ4NDlHMDVxemlkZXpmdFlNenBRMlNnWDMxMEI4ZGpQYkpxd9IBgwFBVV95cUxOcmE4SDNURjJuSjhDenJIODh0STlSVVhIWlN6Nm5vUmJFNEV1MlA0OVgwQldxZ292aE50Sk5DZWVLQzNfZ3EtQVNIYXRFR1UxZkVtV2dxazBlT1JlcDc5cnp3dGV2dnVYS1k2SkMzcm13aWhFc1ljTnFTMENiaFFwMGlubw?oc=5",
-    "summary": "Hofmann trifft erneut – Lilien verlieren auch in Bochum&nbsp;&nbsp;Lilienblog",
-    "published": "2026-11-27T21:23:53+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-27T23:12:29.271652+00:00"
-  },
-  {
-    "id": "dec5f438310a50c9",
-    "title": "VfL Bochum bangt vor dem Pokalhit gegen Augsburg um einen Stammspieler - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYWJfT0pFZmx1MnNWWENoVXVXNFpyMzB3bWdZZE9kMGQ2QUx3WnBJajd6ZG5tQVZPNW9CenFuZllvZkNCWG1HeVZhTGdxTHhaakpfUmZPTnB4ZXdmekZTZXZ4ZzdzZ21qTW9oRmJJdjNuV1lRZUlCTjJpZ0dJd0FUTVJpN3FvN2t1dFFJYjVSS2FSRVU2Vnlzbi1ZS1RBZTBaanhqMTVSTnBnd3BwekszVHN0bmVqdjNOWVhrLWlTMDhydjdiMjBN?oc=5",
-    "summary": "VfL Bochum bangt vor dem Pokalhit gegen Augsburg um einen Stammspieler&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-27T21:18:32+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-27T23:12:29.271652+00:00"
-  },
-  {
-    "id": "669c3daec9262659",
-    "title": "„Wahnsinns-Szene“ bei Sieg des VfL Bochum – „Da hat man den Köttel in der Hose“ - WAZ | Westdeutsche Allgemeine Zeitung",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeEFWV0NHRmotMjk2NzU3QTVsd3ZfMzNoQkZwcEJsVFpDQjZUVzNiVF90YXNyMFVQLU00blI4c1lyLVFzMjZuT3FlRHAyQ0g0YnQ2eHMwWDU1RC13d0t3dzAzSGp4ekRaRHg4YklXdVA4WVRsZ2hqSzU1VVRxQk0zZjZRbURrVEFUMkJqVVpVcVpJUVF0Q01jQWRLZlRqMlMxandXYm5KZUFsM2ViaGI1cng0Vk5IZTRFaWRTQUh1c1gzLXo1bWZWNFFxM2s?oc=5",
-    "summary": "„Wahnsinns-Szene“ bei Sieg des VfL Bochum – „Da hat man den Köttel in der Hose“&nbsp;&nbsp;WAZ | Westdeutsche Allgemeine Zeitung",
-    "published": "2026-11-27T20:56:11+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-27T23:12:29.271652+00:00"
-  },
-  {
-    "id": "9f9c014ddbc1738d",
-    "title": "VfL Bochum: Rösler spricht Klartext und stichelt gegen Medien – \"Ihr versteht das manchmal nicht\" - RevierSport online",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZGpEZ3Vmb2h0X2dFcEhrSHpQdUJHVlJDLXVVZmg2bUdjYjhsaVNuelZGamhPMEotc3cyZDBlY01TaXl1ZG5XX2FzSElMYmYwUVZwbmVhUjlSaGt4ODVFb0sxTm1naF80TWFFajF6dzRTQ0NUeVFMZExzQXNhaTcwS0Q2MG1OVXJ6SVR6RDVVMEpvdGhsSTI5ODhCR2hCLU1jSURoSHI0cmY1VzJ1SXRsMWM2QjFvZFBMU21NQjYzT2lrVHRnUEgyTkh2aVZ3aE45U1lGeXltWUtqdw?oc=5",
-    "summary": "VfL Bochum: Rösler spricht Klartext und stichelt gegen Medien – \"Ihr versteht das manchmal nicht\"&nbsp;&nbsp;RevierSport online",
-    "published": "2026-11-27T20:54:58+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-27T23:12:29.271652+00:00"
-  },
-  {
-    "id": "48d85cc448ddf385",
-    "title": "VfL Bochum: Berkan Taz über sein \"Eiertor\" und die \"geisteskranken\" Paraden von Horn - RevierSport online",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkZvVzIyWGJSMy16eVoyeWl3U1dxWm5UWXFzWmpENUZHanRNdXBROVZaakFLZWVqdzQ0aThXMmNGWDRRYVQ0aHNDTUY3WmxHRVZOZVNiNDJrb290ZTJCRW96WkRZVzVTcGRmMlVPUFowZHlLeENxRVdUWUxVV2lVbE13VFhPUkVFNmhoQXFZRVFzUlhXMVd2c1AzTXh0eFVqZXZ4RUk4QVZhdjlrMXBDUmZrRmY0bjNTLXFHUkIyd2tOYXRxRGptU2VERQ?oc=5",
-    "summary": "VfL Bochum: Berkan Taz über sein \"Eiertor\" und die \"geisteskranken\" Paraden von Horn&nbsp;&nbsp;RevierSport online",
-    "published": "2026-11-27T20:54:00+00:00",
-    "source": "Google News: Bochum",
-    "kind": "suche",
-    "first_seen": "2026-11-27T23:12:29.271652+00:00"
   }
 ]

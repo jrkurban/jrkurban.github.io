@@ -3,31 +3,59 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bochum Aktuell &mdash; Lokale Nachrichten gebuendelt</title>
-<meta name="description" content="Automatisch gebuendelte lokale Nachrichten aus Bochum.">
+<title>Bochum Aktuell — Lokale Nachrichten gebündelt</title>
+<meta name="description" content="Automatisch gebündelte lokale Nachrichten aus Bochum.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  try {
+    var key = "bochum-aktuell-lang";
+    var supported = ["tr", "en", "de"];
+    var lang = localStorage.getItem(key);
+    if (supported.indexOf(lang) === -1) {
+      var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+      lang = "de";
+      for (var i = 0; i < list.length; i++) {
+        var code = String(list[i] || "").toLowerCase().split("-")[0];
+        if (supported.indexOf(code) !== -1) { lang = code; break; }
+      }
+    }
+    document.documentElement.lang = lang;
+    document.documentElement.setAttribute("data-lang", lang);
+  } catch (err) {}
+})();
+</script>
 </head>
 <body>
+<a class="skip-link" href="#content" data-i18n="skip">Zum Inhalt springen</a>
 <header class="shift-board">
   <div class="shift-board-inner">
     <span class="shift-label">BOCHUM AKTUELL</span>
-    <span class="shift-status">STAND&nbsp;&mdash;&nbsp;27.12.2026 11:37 UTC</span>
+    <div class="header-tools">
+      <nav class="lang-switch" aria-label="Sprache wählen" data-i18n-aria="langNav">
+        <button type="button" data-lang="tr" lang="tr" aria-pressed="false" aria-label="Türkisch" data-i18n-aria="langTr">TR</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="Englisch" data-i18n-aria="langEn">EN</button>
+        <button type="button" data-lang="de" lang="de" aria-pressed="true" aria-label="Deutsch" data-i18n-aria="langDe">DE</button>
+      </nav>
+      <span class="shift-status" data-updated="2026-12-27T16:06:26+00:00">STAND&nbsp;—&nbsp;27.12.2026 16:06 UTC</span>
+    </div>
   </div>
 </header>
 
-<main>
+<main id="content">
   <div class="intro">
-    <h1>Was in Bochum passiert.</h1>
-    <p>Automatisch gebuendelt aus staedtischen Meldungen, Behoerden und lokaler Presse. Aktualisiert bei jedem Durchlauf &mdash; keine Anmeldung, kein Rauschen.</p>
+    <h1 data-i18n="heading">Was in Bochum passiert.</h1>
+    <p data-i18n="intro">Automatisch gebündelt aus städtischen Meldungen, Behörden und lokaler Presse. Aktualisiert bei jedem Durchlauf — keine Anmeldung, kein Rauschen.</p>
+    <p class="source-note" data-source-note hidden></p>
   </div>
 
   
 <section class="day-group">
   <div class="day-divider">
-    <span class="day-label">Sonntag, 27. Dezember 2026</span>
+    <span class="day-label" data-date="2026-12-27">Sonntag, 27. Dezember 2026</span>
     <svg class="headframe" viewBox="0 0 60 40" aria-hidden="true">
       <path d="M10 38 L30 4 L50 38 M18 38 L30 16 L42 38 M6 38 H54" />
       <circle cx="30" cy="9" r="2.4" />
@@ -175,7 +203,7 @@
 
 <section class="day-group">
   <div class="day-divider">
-    <span class="day-label">Samstag, 26. Dezember 2026</span>
+    <span class="day-label" data-date="2026-12-26">Samstag, 26. Dezember 2026</span>
     <svg class="headframe" viewBox="0 0 60 40" aria-hidden="true">
       <path d="M10 38 L30 4 L50 38 M18 38 L30 16 L42 38 M6 38 H54" />
       <circle cx="30" cy="9" r="2.4" />
@@ -449,7 +477,7 @@
 
 <section class="day-group">
   <div class="day-divider">
-    <span class="day-label">Freitag, 25. Dezember 2026</span>
+    <span class="day-label" data-date="2026-12-25">Freitag, 25. Dezember 2026</span>
     <svg class="headframe" viewBox="0 0 60 40" aria-hidden="true">
       <path d="M10 38 L30 4 L50 38 M18 38 L30 16 L42 38 M6 38 H54" />
       <circle cx="30" cy="9" r="2.4" />
@@ -525,7 +553,7 @@
     <span class="card-time">16:53</span>
     <span class="card-source">Google News: Bochum</span>
   </div>
-  <h3 class="card-title"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEdxZE1qcmxqQUR6X05yZ0pnUjhmeU1OeV9FYk1nYVNsTVowd3lPdllGTzlnX3N0M0Ixd1FlSFJJeDlEakRobWtzaGdRU250cm1tRnRHOGYzWUl0U0FDbFFCMDBNYVVra2ZZUXlfbE9uSFBEUlR4Q0tDVXNHOUpTTjBob1luaHZjY1NYWmt3cWxmanAxdTVySw?oc=5" target="_blank" rel="noopener">"Man kann nicht mit 3 Gabeln auf einmal essen ..." - myheimat.de</a></h3>
+  <h3 class="card-title"><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEdxZE1qcmxqQUR6X05yZ0pnUjhmeU1OeV9FYk1nYVNsTVowd3lPdllGTzlnX3N0M0Ixd1FlSFJJeDlEakRobWtzaGdRU250cm1tRnRHOGYzWUl0U0FDbFFCMDBNYVVra2ZZUXlfbE9uSFBEUlR4Q0tDVXNHOUpTTjBob1luaHZjY1NYWmt3cWxmanAxdTVySw?oc=5" target="_blank" rel="noopener">&quot;Man kann nicht mit 3 Gabeln auf einmal essen ...&quot; - myheimat.de</a></h3>
   <p class="card-summary">"Man kann nicht mit 3 Gabeln auf einmal essen ..."&nbsp;&nbsp;myheimat.de</p>
 </article>
 
@@ -651,7 +679,7 @@
 
 <section class="day-group">
   <div class="day-divider">
-    <span class="day-label">Donnerstag, 24. Dezember 2026</span>
+    <span class="day-label" data-date="2026-12-24">Donnerstag, 24. Dezember 2026</span>
     <svg class="headframe" viewBox="0 0 60 40" aria-hidden="true">
       <path d="M10 38 L30 4 L50 38 M18 38 L30 16 L42 38 M6 38 H54" />
       <circle cx="30" cy="9" r="2.4" />
@@ -736,7 +764,7 @@
     <span class="card-time">13:07</span>
     <span class="card-source">Google News: Bochum</span>
   </div>
-  <h3 class="card-title"><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnp6d1FpbnIxMHB0TmFwWkEzWlo0R3hDUE5wWERXM0w1M2toVVFsR3RxNXdMSVlhWVNUXzlheUlYM0NYTlNPQXozelA2eDNGVW9sNERPcEpkV1JqaHhFNkZPWnljWjNKYnNydWVsN0tZaUVibjBzZDEyMGpNY3N3akZ1dWpsREozSkt5WkhtaEJidG13UExWMWtwbk1lcXgwWERYWWZWbE1mS2stNjNZWDVlamc4ZWg4cm92Q29aUHJ2ZVl2SHVXUTN1X2xWbHBJc084RUVlQURYX244ampj?oc=5" target="_blank" rel="noopener">VfL Bochum II: Butscher kündigt personelle Veränderungen an – "Da wird sich noch einiges tun" - RevierSport online</a></h3>
+  <h3 class="card-title"><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnp6d1FpbnIxMHB0TmFwWkEzWlo0R3hDUE5wWERXM0w1M2toVVFsR3RxNXdMSVlhWVNUXzlheUlYM0NYTlNPQXozelA2eDNGVW9sNERPcEpkV1JqaHhFNkZPWnljWjNKYnNydWVsN0tZaUVibjBzZDEyMGpNY3N3akZ1dWpsREozSkt5WkhtaEJidG13UExWMWtwbk1lcXgwWERYWWZWbE1mS2stNjNZWDVlamc4ZWg4cm92Q29aUHJ2ZVl2SHVXUTN1X2xWbHBJc084RUVlQURYX244ampj?oc=5" target="_blank" rel="noopener">VfL Bochum II: Butscher kündigt personelle Veränderungen an – &quot;Da wird sich noch einiges tun&quot; - RevierSport online</a></h3>
   <p class="card-summary">VfL Bochum II: Butscher kündigt personelle Veränderungen an – "Da wird sich noch einiges tun"&nbsp;&nbsp;RevierSport online</p>
 </article>
 
@@ -979,7 +1007,7 @@
 
 <section class="day-group">
   <div class="day-divider">
-    <span class="day-label">Mittwoch, 23. Dezember 2026</span>
+    <span class="day-label" data-date="2026-12-23">Mittwoch, 23. Dezember 2026</span>
     <svg class="headframe" viewBox="0 0 60 40" aria-hidden="true">
       <path d="M10 38 L30 4 L50 38 M18 38 L30 16 L42 38 M6 38 H54" />
       <circle cx="30" cy="9" r="2.4" />
@@ -1175,7 +1203,8 @@
 </main>
 
 <footer>
-  <p>Quellen: Stadt Bochum, Landgericht Bochum, lokale Presse via Google&nbsp;News. Erzeugt mit Python + GitHub&nbsp;Actions. Kein redaktioneller Eingriff &mdash; reine Buendelung oeffentlicher Feeds.</p>
+  <p data-i18n="footer">Quellen: Stadt Bochum, Landgericht Bochum, lokale Presse via Google News. Erzeugt mit Python + GitHub Actions. Kein redaktioneller Eingriff — reine Bündelung öffentlicher Feeds.</p>
 </footer>
+<script src="i18n.js"></script>
 </body>
 </html>

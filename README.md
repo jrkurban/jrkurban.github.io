@@ -2,6 +2,7 @@
 
 Bochum icin yerel haberleri otomatik toplayan, tekrarlari eleyen ve
 GitHub Pages'te statik bir sayfa olarak yayinlayan kucuk bir Python projesi.
+Arayuz Turkce, Ingilizce ve Almanca olarak kullanilabilir; dil secimi tarayicida saklanir.
 
 **Canli site:** `https://<kullanici-adin>.github.io/<repo-adin>/` (kurulumdan sonra)
 
@@ -49,6 +50,9 @@ python scripts/build_site.py   # docs/index.html'i uretir
 ```
 
 `docs/index.html`'i tarayicida acarak sonucu gorebilirsin.
+Dil metinleri `docs/i18n.js` icindedir. Sayfa uretilirken `scripts/build_site.py`
+dil seciciyi ve ceviri isaretlerini HTML'e yazar; haber basliklari kaynak
+dilinde (Almanca) kalir.
 
 ## Genisletme fikirleri
 
